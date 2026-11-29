@@ -1,0 +1,945 @@
+/* =========================================================
+   SIDEBAR TOGGLE BUTTON
+   ========================================================= */
+
+.sidebar-toggle {
+
+    /* Keep the button fixed on the screen. */
+    position: fixed;
+
+    /* Place button beside the sidebar. */
+    left: 292px;
+
+    /* Place button near the top. */
+    top: 72px;
+
+    /* Button width. */
+    width: 46px;
+
+    /* Button height. */
+    height: 46px;
+
+    /* Make button circular. */
+    border-radius: 50%;
+
+    /* Purple background. */
+    background:
+        linear-gradient(
+            135deg,
+            #6d28d9,
+            #8b5cf6
+        );
+
+    /* White hamburger icon. */
+    color: #ffffff;
+
+    /* Remove default border. */
+    border: 3px solid #ffffff;
+
+    /* Make icon large. */
+    font-size: 22px;
+
+    /* Center icon. */
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    /* Put above sidebar. */
+    z-index: 1200;
+
+    /* Clickable cursor. */
+    cursor: pointer;
+
+    /* Shadow. */
+    box-shadow:
+        0 6px 18px
+        rgba(109, 40, 217, 0.30);
+
+    /* Smooth movement. */
+    transition:
+        left 0.3s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+/* Toggle hover effect. */
+.sidebar-toggle:hover {
+
+    transform: scale(1.05);
+
+    box-shadow:
+        0 8px 22px
+        rgba(109, 40, 217, 0.40);
+
+}
+
+
+/* =========================================================
+   SIDEBAR COLLAPSED STATE
+   ========================================================= */
+
+/* Move toggle when sidebar is closed. */
+body.sidebar-collapsed .sidebar-toggle {
+
+    left: 20px;
+
+}
+
+
+/* Hide sidebar when collapsed. */
+body.sidebar-collapsed .sidebar {
+
+    transform: translateX(-100%);
+
+}
+
+
+/* Move main content when sidebar closes. */
+body.sidebar-collapsed .main-content {
+
+    margin-left: 0;
+
+    width: 100%;
+
+}
+
+
+/* Smooth sidebar animation. */
+.sidebar {
+
+    transition:
+        transform 0.3s ease;
+
+}
+
+
+/* Smooth main content animation. */
+.main-content {
+
+    transition:
+        margin-left 0.3s ease,
+        width 0.3s ease;
+
+}
+/* =========================================================
+   DASHBOARD CSS
+   ========================================================= */
+
+
+/* =========================================================
+   TOP BAR
+   ========================================================= */
+
+
+/* Dashboard top navigation. */
+.topbar {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 30px;
+
+}
+
+
+/* Small page description. */
+.page-title {
+
+    font-size: 12px;
+
+    color: #8991a5;
+
+    margin-bottom: 5px;
+
+}
+
+
+/* Main page heading. */
+.page-heading {
+
+    font-size: 25px;
+
+    font-weight: 800;
+
+    margin: 0;
+
+}
+
+
+/* Logged-in user area. */
+.user-area {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 11px;
+
+}
+
+
+/* User information. */
+.user-info {
+
+    text-align: right;
+
+}
+
+
+/* User name. */
+.user-info strong {
+
+    display: block;
+
+    font-size: 11px;
+
+}
+
+
+/* User email. */
+.user-info span {
+
+    color: #98a2b3;
+
+    font-size: 8px;
+
+}
+
+
+/* User avatar. */
+.avatar {
+
+    width: 39px;
+
+    height: 39px;
+
+    border-radius: 50%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #6d28d9,
+            #8b5cf6
+        );
+
+    color: white;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+}
+
+
+/* =========================================================
+   WELCOME CARD
+   ========================================================= */
+
+
+/* Main welcome card. */
+.welcome-card {
+
+    background:
+        linear-gradient(
+            110deg,
+            #171442,
+            #312078,
+            #4c2a9a
+        );
+
+    border-radius: 18px;
+
+    padding: 27px 30px;
+
+    color: white;
+
+    position: relative;
+
+    overflow: hidden;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* Decorative circle. */
+.welcome-card::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 230px;
+
+    height: 230px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(139,92,246,0.16);
+
+    right: -70px;
+
+    top: -100px;
+
+}
+
+
+/* Welcome heading. */
+.welcome-card h2 {
+
+    margin: 0 0 7px;
+
+    font-size: 22px;
+
+    position: relative;
+
+    z-index: 1;
+
+}
+
+
+/* Welcome description. */
+.welcome-card p {
+
+    margin: 0;
+
+    color: #d5d0ed;
+
+    font-size: 10px;
+
+    position: relative;
+
+    z-index: 1;
+
+}
+
+
+/* =========================================================
+   STATISTICS
+   ========================================================= */
+
+
+/* Statistics grid. */
+.stats-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 15px;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* Statistic card. */
+.stat-card {
+
+    background: white;
+
+    border: 1px solid #eaecf0;
+
+    border-radius: 13px;
+
+    padding: 18px;
+
+    box-shadow:
+        0 5px 20px
+        rgba(16,24,40,0.035);
+
+}
+
+
+/* Statistic icon. */
+.stat-icon {
+
+    width: 32px;
+
+    height: 32px;
+
+    border-radius: 9px;
+
+    background: #f3edff;
+
+    color: #7c3aed;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 14px;
+
+    margin-bottom: 12px;
+
+}
+
+
+/* Statistic number. */
+.stat-number {
+
+    font-size: 22px;
+
+    font-weight: 800;
+
+    margin-bottom: 3px;
+
+}
+
+
+/* Statistic label. */
+.stat-label {
+
+    color: #98a2b3;
+
+    font-size: 9px;
+
+}
+
+
+/* =========================================================
+   SECTION HEADER
+   ========================================================= */
+
+
+/* Section heading container. */
+.section-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 12px;
+
+}
+
+
+/* Section heading. */
+.section-title {
+
+    font-size: 15px;
+
+    font-weight: 800;
+
+    margin: 0;
+
+}
+
+
+/* =========================================================
+   CAREER TOOLS
+   ========================================================= */
+
+
+/* Career tools grid. */
+.feature-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 15px;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* Career feature card. */
+.feature-card {
+
+    background: white;
+
+    border: 1px solid #eaecf0;
+
+    border-radius: 13px;
+
+    padding: 20px;
+
+    transition: all 0.2s ease;
+
+}
+
+
+/* Card hover effect. */
+.feature-card:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 12px 30px
+        rgba(16,24,40,0.08);
+
+    border-color: #ddd1ff;
+
+}
+
+
+/* Feature icon. */
+.feature-icon {
+
+    width: 38px;
+
+    height: 38px;
+
+    border-radius: 10px;
+
+    background: #f3edff;
+
+    color: #6d28d9;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 17px;
+
+    margin-bottom: 12px;
+
+}
+
+
+/* Feature heading. */
+.feature-card h3 {
+
+    margin: 0 0 5px;
+
+    font-size: 12px;
+
+}
+
+
+/* Feature description. */
+.feature-card p {
+
+    margin: 0 0 14px;
+
+    color: #8a93a6;
+
+    font-size: 9px;
+
+    line-height: 1.6;
+
+}
+
+
+/* Feature button. */
+.feature-button {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 5px;
+
+    color: #6d28d9;
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+}
+
+
+/* =========================================================
+   BOTTOM GRID
+   ========================================================= */
+
+
+/* Bottom dashboard cards. */
+.bottom-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 15px;
+
+}
+
+
+/* Bottom card. */
+.bottom-card {
+
+    background: white;
+
+    border: 1px solid #eaecf0;
+
+    border-radius: 13px;
+
+    padding: 20px;
+
+}
+
+
+/* Progress top row. */
+.progress-top {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-bottom: 10px;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+}
+
+
+/* Progress percentage. */
+.progress-percent {
+
+    color: #7c3aed;
+
+}
+
+
+/* Progress background. */
+.progress-bar {
+
+    width: 100%;
+
+    height: 7px;
+
+    background: #eeeef3;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    margin-bottom: 9px;
+
+}
+
+
+/* Progress fill. */
+.progress-fill {
+
+    height: 100%;
+
+    background:
+        linear-gradient(
+            90deg,
+            #6d28d9,
+            #8b5cf6
+        );
+
+    border-radius: 10px;
+
+}
+
+
+/* Progress description. */
+.progress-description {
+
+    color: #98a2b3;
+
+    font-size: 8px;
+
+    line-height: 1.5;
+
+}
+
+
+/* =========================================================
+   ACTIVITY
+   ========================================================= */
+
+
+/* Activity row. */
+.activity {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 8px 0;
+
+    border-bottom:
+        1px solid #f0f1f4;
+
+}
+
+
+/* Remove border from final activity. */
+.activity:last-child {
+
+    border-bottom: none;
+
+}
+
+
+/* Activity icon. */
+.activity-icon {
+
+    width: 29px;
+
+    height: 29px;
+
+    border-radius: 8px;
+
+    background: #f3edff;
+
+    color: #7c3aed;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 12px;
+
+}
+
+
+/* Activity text. */
+.activity-text {
+
+    font-size: 9px;
+
+    color: #667085;
+
+}
+
+
+/* =========================================================
+   DASHBOARD RESPONSIVE DESIGN
+   ========================================================= */
+
+
+@media (max-width: 1000px) {
+
+    /* Display two statistic cards per row. */
+    .stats-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    /* Display one feature card per row. */
+    .feature-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    /* Display one bottom card per row. */
+    .bottom-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    /* Hide user details on small screens. */
+    .user-info {
+
+        display: none;
+
+    }
+
+}
+
+
+@media (max-width: 430px) {
+
+    /* Display one statistic card per row. */
+    .stats-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+/* =========================================================
+   MAIN DASHBOARD CONTENT
+   ========================================================= */
+
+.main-content {
+
+    /* Sidebar is 280px wide. */
+    margin-left: 280px;
+
+    /* Dashboard internal spacing. */
+    padding: 30px;
+
+    /* Use remaining screen width. */
+    width: calc(100% - 280px);
+
+    /* Prevent padding from increasing width. */
+    box-sizing: border-box;
+
+    /* Prevent horizontal overflow. */
+    min-width: 0;
+
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .main-content {
+
+        /* Sidebar becomes 250px. */
+        margin-left: 250px;
+
+        /* Calculate remaining width. */
+        width: calc(100% - 250px);
+
+        /* Smaller spacing. */
+        padding: 25px;
+
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 650px) {
+
+    .main-content {
+
+        /* Remove sidebar offset. */
+        margin-left: 0;
+
+        /* Full width. */
+        width: 100%;
+
+        /* Mobile spacing. */
+        padding: 20px;
+
+    }
+
+}
+
+/* =========================================================
+   RESPONSIVE MAIN CONTENT
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .main-content {
+
+        /* Match smaller sidebar. */
+        margin-left: 250px;
+
+        /* Recalculate width. */
+        width: calc(100% - 250px);
+
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .main-content {
+
+        /* Remove sidebar offset on mobile. */
+        margin-left: 0;
+
+        /* Use full width. */
+        width: 100%;
+
+        /* Smaller mobile padding. */
+        padding: 20px;
+
+    }
+
+}
+/* =========================================================
+   MOBILE SIDEBAR
+   ========================================================= */
+
+@media (max-width: 650px) {
+
+    /* Sidebar starts hidden on mobile. */
+    .sidebar {
+
+        transform: translateX(-100%);
+
+    }
+
+
+    /* Show sidebar when opened. */
+    body:not(.sidebar-collapsed) .sidebar {
+
+        transform: translateX(0);
+
+    }
+
+
+    /* Toggle position on mobile. */
+    .sidebar-toggle {
+
+        left: 20px;
+
+        top: 20px;
+
+        width: 44px;
+
+        height: 44px;
+
+    }
+
+
+    /* Main content uses full width. */
+    .main-content {
+
+        margin-left: 0;
+
+        width: 100%;
+
+        padding: 20px;
+
+    }
+
+
+    /* Topbar gets extra space for toggle button. */
+    .topbar {
+
+        padding-top: 45px;
+
+    }
+
+}

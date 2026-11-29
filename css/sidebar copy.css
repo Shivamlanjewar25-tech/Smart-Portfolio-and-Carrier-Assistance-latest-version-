@@ -1,0 +1,777 @@
+/* =========================================================
+   SMART PORTFOLIO SIDEBAR
+   Professional Sidebar Design
+   ========================================================= */
+
+
+/* =========================================================
+   SIDEBAR CONTAINER
+   ========================================================= */
+
+.sidebar {
+
+    /* Keep the sidebar fixed while the page scrolls. */
+    position: fixed;
+
+    /* Attach sidebar to the left side. */
+    left: 0;
+
+    /* Attach sidebar to the top. */
+    top: 0;
+
+    /* Full viewport height. */
+    height: 100vh;
+
+    /* Sidebar width. */
+    width: 280px;
+
+    /* Prevent padding from increasing width. */
+    box-sizing: border-box;
+
+    /* Dark professional background. */
+    background:
+        linear-gradient(
+            180deg,
+            #11132f 0%,
+            #121331 45%,
+            #15143a 100%
+        );
+
+    /* White text. */
+    color: #ffffff;
+
+    /* Keep sidebar above content. */
+    z-index: 1000;
+
+    /* Internal spacing. */
+    padding: 20px;
+
+    /* Allow vertical scrolling. */
+    overflow-y: auto;
+
+    /* Prevent horizontal scrolling. */
+    overflow-x: hidden;
+
+}
+
+
+/* =========================================================
+   SIDEBAR SCROLLBAR
+   ========================================================= */
+
+.sidebar::-webkit-scrollbar {
+
+    /* Make scrollbar narrow. */
+    width: 5px;
+
+}
+
+
+.sidebar::-webkit-scrollbar-thumb {
+
+    /* Purple scrollbar. */
+    background: rgba(139, 92, 246, 0.35);
+
+    /* Rounded scrollbar. */
+    border-radius: 10px;
+
+}
+
+
+/* =========================================================
+   BRAND
+   ========================================================= */
+
+.brand {
+
+    /* Put logo and name beside each other. */
+    display: flex;
+
+    /* Align items vertically. */
+    align-items: center;
+
+    /* Space between logo and text. */
+    gap: 13px;
+
+    /* Space below brand. */
+    margin-bottom: 38px;
+
+}
+
+
+/* =========================================================
+   BRAND LOGO
+   ========================================================= */
+
+.brand-logo {
+
+    /* Logo width. */
+    width: 54px;
+
+    /* Logo height. */
+    height: 54px;
+
+    /* Rounded corners. */
+    border-radius: 16px;
+
+    /* Purple gradient. */
+    background:
+        linear-gradient(
+            135deg,
+            #6d28d9,
+            #8b5cf6
+        );
+
+    /* Center logo text. */
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    /* White logo text. */
+    color: #ffffff;
+
+    /* Logo font size. */
+    font-size: 16px;
+
+    /* Logo font weight. */
+    font-weight: 800;
+
+    /* Purple shadow. */
+    box-shadow:
+        0 10px 25px
+        rgba(109, 40, 217, 0.25);
+
+    /* Prevent logo from shrinking. */
+    flex-shrink: 0;
+
+}
+
+
+/* =========================================================
+   BRAND NAME
+   ========================================================= */
+
+.brand-name {
+
+    /* Brand text size. */
+    font-size: 16px;
+
+    /* Bold brand text. */
+    font-weight: 800;
+
+    /* Prevent wrapping. */
+    white-space: nowrap;
+
+}
+
+
+.brand-name span {
+
+    /* Put subtitle on another line. */
+    display: block;
+
+    /* Subtitle size. */
+    font-size: 9px;
+
+    /* Subtitle color. */
+    color: #a8aec2;
+
+    /* Space above subtitle. */
+    margin-top: 4px;
+
+    /* Normal font weight. */
+    font-weight: 500;
+
+}
+
+
+/* =========================================================
+   NAVIGATION TITLE
+   ========================================================= */
+
+.nav-title {
+
+    /* Title size. */
+    font-size: 10px;
+
+    /* Uppercase text. */
+    text-transform: uppercase;
+
+    /* Letter spacing. */
+    letter-spacing: 1.4px;
+
+    /* Title color. */
+    color: #7f86a5;
+
+    /* Bottom spacing. */
+    margin: 0 0 12px 15px;
+
+    /* Bold title. */
+    font-weight: 700;
+
+}
+
+
+/* =========================================================
+   NAVIGATION ITEM
+   ========================================================= */
+
+.nav-item {
+
+    /* Full available width. */
+    width: 100%;
+
+    /* Prevent width problems. */
+    box-sizing: border-box;
+
+    /* Remove link underline. */
+    text-decoration: none;
+
+    /* Default text color. */
+    color: #cbd0e0;
+
+    /* Flex layout. */
+    display: flex;
+
+    /* Center vertically. */
+    align-items: center;
+
+    /* Space between icon and text. */
+    gap: 13px;
+
+    /* Internal spacing. */
+    padding: 13px 15px;
+
+    /* Rounded corners. */
+    border-radius: 12px;
+
+    /* Space below item. */
+    margin-bottom: 7px;
+
+    /* IMPORTANT:
+       Remove browser button border. */
+    border: none;
+
+    /* IMPORTANT:
+       Remove browser button background. */
+    background: transparent;
+
+    /* Remove browser button appearance. */
+    appearance: none;
+
+    -webkit-appearance: none;
+
+    /* Use project font. */
+    font-family: inherit;
+
+    /* Font size. */
+    font-size: 14px;
+
+    /* Left-align button text. */
+    text-align: left;
+
+    /* Pointer cursor. */
+    cursor: pointer;
+
+    /* Smooth animation. */
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+
+}
+
+
+/* =========================================================
+   IMPORTANT RESUME BUTTON FIX
+   ========================================================= */
+
+/*
+   The Resume button is a <button>, not an <a>.
+   This rule prevents browser default button styling.
+*/
+
+.resume-toggle {
+
+    /* Full width. */
+    width: 100%;
+
+    /* Remove browser border. */
+    border: 0;
+
+    /* Remove browser background. */
+    background: transparent;
+
+    /* Remove outline except keyboard focus. */
+    outline: none;
+
+    /* Use normal project font. */
+    font-family: inherit;
+
+    /* Use normal project text size. */
+    font-size: 14px;
+
+    /* Use pointer cursor. */
+    cursor: pointer;
+
+    /* Keep the button in the sidebar. */
+    display: flex;
+
+    /* Align all items. */
+    align-items: center;
+
+}
+
+
+/* =========================================================
+   NAVIGATION HOVER
+   ========================================================= */
+
+.nav-item:hover {
+
+    /* Purple transparent background. */
+    background:
+        rgba(124, 58, 237, 0.13);
+
+    /* White text. */
+    color: #ffffff;
+
+}
+
+
+/* =========================================================
+   ACTIVE NAVIGATION
+   ========================================================= */
+
+.nav-item.active {
+
+    /* Purple active background. */
+    background:
+        linear-gradient(
+            135deg,
+            #392077,
+            #2b195f
+        );
+
+    /* White active text. */
+    color: #ffffff;
+
+    /* Subtle shadow. */
+    box-shadow:
+        0 8px 20px
+        rgba(0, 0, 0, 0.12);
+
+}
+
+
+/* =========================================================
+   NAVIGATION ICON
+   ========================================================= */
+
+.nav-icon {
+
+    /* Icon width. */
+    width: 34px;
+
+    /* Icon height. */
+    height: 34px;
+
+    /* Prevent shrinking. */
+    flex-shrink: 0;
+
+    /* Rounded icon. */
+    border-radius: 9px;
+
+    /* Dark transparent background. */
+    background:
+        rgba(255, 255, 255, 0.06);
+
+    /* Center icon. */
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    /* Icon color. */
+    color: #c6a8ff;
+
+    /* Icon size. */
+    font-size: 15px;
+
+}
+
+
+/* =========================================================
+   ACTIVE ICON
+   ========================================================= */
+
+.nav-item.active .nav-icon {
+
+    /* Purple active icon background. */
+    background:
+        rgba(139, 92, 246, 0.25);
+
+    /* White icon. */
+    color: #ffffff;
+
+}
+
+
+/* =========================================================
+   NAVIGATION TEXT
+   ========================================================= */
+
+.nav-text {
+
+    /* Take remaining space. */
+    flex: 1;
+
+    /* Keep text aligned. */
+    line-height: 1;
+
+}
+
+
+/* =========================================================
+   RESUME MENU CONTAINER
+   ========================================================= */
+
+.resume-menu {
+
+    /* Full width. */
+    width: 100%;
+
+    /* Prevent width problems. */
+    box-sizing: border-box;
+
+}
+
+
+/* =========================================================
+   RESUME ARROW
+   ========================================================= */
+
+.resume-arrow {
+
+    /* Push arrow to the right. */
+    margin-left: auto;
+
+    /* Arrow size. */
+    font-size: 20px;
+
+    /* Arrow color. */
+    color: #8f96b1;
+
+    /* Keep arrow centered. */
+    line-height: 1;
+
+    /* Smooth rotation. */
+    transition:
+        transform 0.2s ease;
+
+}
+
+
+/* =========================================================
+   RESUME SUBMENU
+   ========================================================= */
+
+.resume-submenu {
+
+    /* Hide submenu by default. */
+    display: none;
+
+    /* Keep submenu inside sidebar. */
+    width: 100%;
+
+    /* Prevent width problems. */
+    box-sizing: border-box;
+
+    /* Indent submenu from main icon. */
+    padding-left: 49px;
+
+    /* Space below submenu. */
+    padding-bottom: 5px;
+
+    /* Prevent accidental horizontal overflow. */
+    overflow: hidden;
+
+}
+
+
+/* =========================================================
+   OPEN RESUME SUBMENU
+   ========================================================= */
+
+.resume-menu.resume-open .resume-submenu {
+
+    /* Show submenu. */
+    display: block;
+
+}
+
+
+/* =========================================================
+   SUBMENU ITEM
+   ========================================================= */
+
+.resume-submenu .submenu-item {
+
+    /* IMPORTANT:
+       Make submenu links flex rows. */
+    display: flex;
+
+    /* Center icon and text vertically. */
+    align-items: center;
+
+    /* Space between icon and text. */
+    gap: 10px;
+
+    /* Full available width. */
+    width: 100%;
+
+    /* Prevent width problems. */
+    box-sizing: border-box;
+
+    /* Remove underline. */
+    text-decoration: none;
+
+    /* Submenu text color. */
+    color: #aeb5ca;
+
+    /* Font size. */
+    font-size: 13px;
+
+    /* Font weight. */
+    font-weight: 500;
+
+    /* Internal spacing. */
+    padding: 9px 10px;
+
+    /* Rounded corners. */
+    border-radius: 8px;
+
+    /* Remove default margin. */
+    margin: 0 0 2px 0;
+
+    /* Smooth animation. */
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+
+}
+
+
+/* =========================================================
+   SUBMENU HOVER
+   ========================================================= */
+
+.resume-submenu .submenu-item:hover {
+
+    /* Purple transparent background. */
+    background:
+        rgba(124, 58, 237, 0.12);
+
+    /* White text. */
+    color: #ffffff;
+
+}
+
+
+/* =========================================================
+   ACTIVE SUBMENU
+   ========================================================= */
+
+.resume-submenu .submenu-item.submenu-active {
+
+    /* Purple background. */
+    background:
+        rgba(124, 58, 237, 0.18);
+
+    /* White text. */
+    color: #ffffff;
+
+}
+
+
+/* =========================================================
+   SUBMENU ICON
+   ========================================================= */
+
+.resume-submenu .submenu-icon {
+
+    /* Fixed icon width. */
+    width: 20px;
+
+    /* Prevent shrinking. */
+    min-width: 20px;
+
+    /* Center icon. */
+    display: inline-flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    /* Purple color. */
+    color: #9b7bea;
+
+    /* Bold icon. */
+    font-weight: 700;
+
+}
+
+
+/* =========================================================
+   SUBMENU TEXT
+   ========================================================= */
+
+.resume-submenu .submenu-text {
+
+    /* Prevent text from behaving like raw inline text. */
+    display: block;
+
+    /* Allow text to use remaining width. */
+    flex: 1;
+
+    /* Keep text on one line. */
+    white-space: nowrap;
+
+}
+
+
+/* =========================================================
+   ACCOUNT SECTION
+   ========================================================= */
+
+.account-title {
+
+    /* Extra space before Account. */
+    margin-top: 28px;
+
+}
+
+
+/* =========================================================
+   SIDEBAR BOTTOM
+   ========================================================= */
+
+.sidebar-bottom {
+
+    /* Push logout downward. */
+    margin-top: 70px;
+
+}
+
+
+/* =========================================================
+   LOGOUT
+   ========================================================= */
+
+.logout-item {
+
+    /* Muted logout color. */
+    color: #aeb5ca;
+
+}
+
+
+/* =========================================================
+   LOGOUT HOVER
+   ========================================================= */
+
+.logout-item:hover {
+
+    /* Slight red hover background. */
+    background:
+        rgba(239, 68, 68, 0.10);
+
+    /* White text. */
+    color: #ffffff;
+
+}
+
+
+/* =========================================================
+   KEYBOARD FOCUS
+   ========================================================= */
+
+.nav-item:focus-visible {
+
+    /* Visible keyboard focus. */
+    outline: 2px solid #8b5cf6;
+
+    /* Keep focus away from edge. */
+    outline-offset: 2px;
+
+}
+
+
+/* =========================================================
+   RESPONSIVE SIDEBAR
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .sidebar {
+
+        /* Smaller sidebar. */
+        width: 250px;
+
+        /* Smaller padding. */
+        padding: 16px;
+
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE SIDEBAR
+   ========================================================= */
+
+@media (max-width: 650px) {
+
+    .sidebar {
+
+        /* Mobile sidebar width. */
+        width: 230px;
+
+    }
+
+
+    .brand-name {
+
+        /* Smaller brand name. */
+        font-size: 14px;
+
+    }
+
+
+    .nav-item {
+
+        /* Smaller menu text. */
+        font-size: 13px;
+
+    }
+
+
+    .resume-toggle {
+
+        /* Match mobile menu size. */
+        font-size: 13px;
+
+    }
+
+
+    .resume-submenu .submenu-item {
+
+        /* Smaller submenu text. */
+        font-size: 12px;
+
+    }
+
+}

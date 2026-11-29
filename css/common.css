@@ -1,0 +1,142 @@
+/* =========================================================
+   COMMON WEBSITE CSS
+   ========================================================= */
+
+
+/* Apply border-box sizing to every element. */
+* {
+
+    box-sizing: border-box;
+
+}
+
+
+/* Remove default body spacing. */
+body {
+
+    margin: 0;
+
+    /* Set the main website font. */
+    font-family: "Inter", sans-serif;
+
+    /* Set the dashboard background. */
+    background: #f6f7fb;
+
+    /* Set the default text color. */
+    color: #172033;
+
+}
+
+
+/* Remove default link styling. */
+a {
+
+    text-decoration: none;
+
+    color: inherit;
+
+}
+
+
+/* Make buttons and form elements use the same font. */
+button,
+input,
+textarea,
+select {
+
+    font-family: inherit;
+
+}
+
+
+/* Make images responsive. */
+img {
+
+    max-width: 100%;
+
+}
+
+
+/* Remove default heading margins. */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+
+    margin-top: 0;
+
+}
+
+
+/* Main dashboard wrapper. */
+.dashboard-layout {
+
+    min-height: 100vh;
+
+}
+
+
+/* Main content area beside sidebar. */
+.main-content {
+
+    margin-left: 245px;
+
+    width: calc(100% - 245px);
+
+    min-height: calc(100vh - 70px);
+
+    padding: 27px 34px;
+
+}
+
+
+/* =========================================================
+   RESPONSIVE COMMON STYLES
+   ========================================================= */
+
+@media (max-width: 1000px) {
+
+    /* Reduce sidebar width on medium screens. */
+    .sidebar {
+
+        width: 205px;
+
+    }
+
+
+    /* Adjust main content according to sidebar width. */
+    .main-content {
+
+        margin-left: 205px;
+
+        width: calc(100% - 205px);
+
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    /* Hide sidebar on small screens for now. */
+    .sidebar {
+
+        display: none;
+
+    }
+
+
+    /* Make main content full width. */
+    .main-content {
+
+        margin-left: 0;
+
+        width: 100%;
+
+        padding: 20px;
+
+    }
+
+}

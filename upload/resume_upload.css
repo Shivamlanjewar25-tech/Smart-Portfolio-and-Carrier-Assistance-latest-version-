@@ -1,0 +1,1630 @@
+/* =========================================================
+   SMART PORTFOLIO
+   RESUME UPLOAD PAGE
+   ========================================================= */
+
+
+/* =========================================================
+   GLOBAL RESET
+   ========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+
+/* Remove default browser spacing. */
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+
+/* =========================================================
+   BODY
+   ========================================================= */
+
+body {
+
+    /* Professional system font stack. */
+    font-family:
+        Inter,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        Arial,
+        sans-serif;
+
+    /* Light application background. */
+    background: #f4f6fa;
+
+    /* Main text color. */
+    color: #172033;
+
+    /* Improve font rendering. */
+    -webkit-font-smoothing: antialiased;
+
+}
+
+
+/* =========================================================
+   PAGE
+   ========================================================= */
+
+.upload-page {
+
+    /* Minimum page height. */
+    min-height: 100vh;
+
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.upload-header {
+
+    /* Header background. */
+    background: #ffffff;
+
+    /* Bottom border. */
+    border-bottom: 1px solid #e5e7eb;
+
+    /* Header height. */
+    min-height: 72px;
+
+    /* Horizontal spacing. */
+    padding: 0 42px;
+
+    /* Align header contents. */
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+}
+
+
+/* Left header area. */
+
+.header-left {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+}
+
+
+/* Brand square. */
+
+.brand-mark {
+
+    width: 38px;
+
+    height: 38px;
+
+    border-radius: 11px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #6d28d9,
+            #8b5cf6
+        );
+
+    color: #ffffff;
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+    box-shadow:
+        0 7px 18px
+        rgba(109, 40, 217, 0.20);
+
+}
+
+
+/* Brand text wrapper. */
+
+.brand-text {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 2px;
+
+}
+
+
+/* Small brand name. */
+
+.brand-text span {
+
+    color: #6d28d9;
+
+    font-size: 9px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+
+}
+
+
+/* Page name. */
+
+.brand-text strong {
+
+    color: #111827;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+}
+
+
+/* Header actions. */
+
+.header-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+}
+
+
+/* Header link. */
+
+.header-link {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-height: 38px;
+
+    padding: 0 14px;
+
+    border: 1px solid #d9dee8;
+
+    border-radius: 9px;
+
+    background: #ffffff;
+
+    color: #344054;
+
+    text-decoration: none;
+
+    font-size: 12px;
+
+    font-weight: 650;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease,
+        border-color 0.2s ease;
+
+}
+
+
+/* Header link hover. */
+
+.header-link:hover {
+
+    background: #f8f9fc;
+
+    border-color: #cfd5df;
+
+    transform: translateY(-1px);
+
+}
+
+
+/* =========================================================
+   MAIN CONTAINER
+   ========================================================= */
+
+.upload-container {
+
+    width: min(1120px, calc(100% - 40px));
+
+    margin: 0 auto;
+
+    padding: 42px 0 70px;
+
+}
+
+
+/* =========================================================
+   PAGE INTRO
+   ========================================================= */
+
+.page-intro {
+
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: space-between;
+
+    gap: 30px;
+
+    margin-bottom: 28px;
+
+}
+
+
+/* Small purple label. */
+
+.eyebrow {
+
+    display: inline-block;
+
+    color: #6d28d9;
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+
+    text-transform: uppercase;
+
+}
+
+
+/* Main page title. */
+
+.page-intro h1 {
+
+    margin: 7px 0 8px;
+
+    color: #101828;
+
+    font-size: 32px;
+
+    line-height: 1.15;
+
+    letter-spacing: -0.7px;
+
+    font-weight: 800;
+
+}
+
+
+/* Page description. */
+
+.page-intro p {
+
+    max-width: 650px;
+
+    margin: 0;
+
+    color: #667085;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+
+}
+
+
+/* =========================================================
+   USER BADGE
+   ========================================================= */
+
+.user-badge {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 9px 13px;
+
+    background: #ffffff;
+
+    border: 1px solid #e5e7eb;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 5px 18px
+        rgba(15, 23, 42, 0.04);
+
+}
+
+
+/* User avatar. */
+
+.user-avatar {
+
+    width: 34px;
+
+    height: 34px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #ede9fe;
+
+    color: #6d28d9;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+}
+
+
+/* User badge text. */
+
+.user-badge div {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 2px;
+
+}
+
+
+/* Signed-in label. */
+
+.user-badge small {
+
+    color: #98a2b3;
+
+    font-size: 9px;
+
+}
+
+
+/* User name. */
+
+.user-badge strong {
+
+    color: #344054;
+
+    font-size: 11px;
+
+}
+
+
+/* =========================================================
+   MESSAGES
+   ========================================================= */
+
+.message {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 12px;
+
+    padding: 14px 16px;
+
+    margin-bottom: 20px;
+
+    border-radius: 12px;
+
+}
+
+
+/* Message icon. */
+
+.message-icon {
+
+    width: 28px;
+
+    height: 28px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 8px;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+}
+
+
+/* Message title. */
+
+.message strong {
+
+    display: block;
+
+    font-size: 12px;
+
+}
+
+
+/* Message text. */
+
+.message p {
+
+    margin: 3px 0 0;
+
+    font-size: 11px;
+
+    line-height: 1.5;
+
+}
+
+
+/* Error message. */
+
+.message-error {
+
+    background: #fff7f7;
+
+    border: 1px solid #fecaca;
+
+    color: #991b1b;
+
+}
+
+
+/* Error icon. */
+
+.message-error .message-icon {
+
+    background: #fee2e2;
+
+    color: #dc2626;
+
+}
+
+
+/* Success message. */
+
+.message-success {
+
+    background: #f4fdf7;
+
+    border: 1px solid #bbf7d0;
+
+    color: #166534;
+
+}
+
+
+/* Success icon. */
+
+.message-success .message-icon {
+
+    background: #dcfce7;
+
+    color: #16a34a;
+
+}
+
+
+/* =========================================================
+   MAIN GRID
+   ========================================================= */
+
+.upload-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.55fr)
+        minmax(300px, 0.85fr);
+
+    gap: 22px;
+
+    align-items: stretch;
+
+}
+
+
+/* =========================================================
+   UPLOAD CARD
+   ========================================================= */
+
+.upload-card {
+
+    background: #ffffff;
+
+    border: 1px solid #e4e7ec;
+
+    border-radius: 16px;
+
+    padding: 26px;
+
+    box-shadow:
+        0 12px 35px
+        rgba(15, 23, 42, 0.06);
+
+}
+
+
+/* =========================================================
+   CARD HEADING
+   ========================================================= */
+
+.card-heading {
+
+    margin-bottom: 22px;
+
+}
+
+
+/* Heading inner wrapper. */
+
+.card-heading > div {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 12px;
+
+}
+
+
+/* Number badge. */
+
+.card-number {
+
+    width: 31px;
+
+    height: 31px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 9px;
+
+    background: #f3efff;
+
+    color: #6d28d9;
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+}
+
+
+/* Card title. */
+
+.card-heading h2 {
+
+    margin: 0;
+
+    color: #101828;
+
+    font-size: 18px;
+
+    font-weight: 750;
+
+}
+
+
+/* Card description. */
+
+.card-heading p {
+
+    margin: 5px 0 0;
+
+    color: #667085;
+
+    font-size: 11px;
+
+}
+
+
+/* =========================================================
+   DROP ZONE
+   ========================================================= */
+
+.drop-zone {
+
+    position: relative;
+
+    min-height: 245px;
+
+    padding: 35px 25px;
+
+    border: 1.5px dashed #c9b8f5;
+
+    border-radius: 14px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #fcfaff,
+            #ffffff
+        );
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    cursor: pointer;
+
+    transition:
+        border-color 0.2s ease,
+        background 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+
+}
+
+
+/* Hide the actual file input. */
+
+.drop-zone input[type="file"] {
+
+    position: absolute;
+
+    width: 1px;
+
+    height: 1px;
+
+    opacity: 0;
+
+    pointer-events: none;
+
+}
+
+
+/* Upload icon. */
+
+.upload-icon {
+
+    width: 58px;
+
+    height: 58px;
+
+    margin-bottom: 15px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 16px;
+
+    background: #ede9fe;
+
+    color: #6d28d9;
+
+    font-size: 28px;
+
+    font-weight: 500;
+
+    transition:
+        transform 0.2s ease,
+        background 0.2s ease;
+
+}
+
+
+/* Drop zone title. */
+
+.drop-zone > strong {
+
+    color: #344054;
+
+    font-size: 14px;
+
+    font-weight: 750;
+
+}
+
+
+/* Drop zone description. */
+
+.drop-zone > span:not(.upload-icon):not(.selected-file) {
+
+    margin-top: 6px;
+
+    color: #98a2b3;
+
+    font-size: 11px;
+
+}
+
+
+/* Selected file. */
+
+.selected-file {
+
+    max-width: 90%;
+
+    margin-top: 14px;
+
+    padding: 6px 11px;
+
+    border-radius: 7px;
+
+    background: #f8f9fc;
+
+    color: #667085;
+
+    font-size: 10px;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+
+    white-space: nowrap;
+
+}
+
+
+/* Drop zone hover. */
+
+.drop-zone:hover {
+
+    border-color: #8b5cf6;
+
+    background: #faf8ff;
+
+    box-shadow:
+        0 8px 25px
+        rgba(109, 40, 217, 0.07);
+
+}
+
+
+/* Hover icon. */
+
+.drop-zone:hover .upload-icon {
+
+    transform: translateY(-3px);
+
+}
+
+
+/* Drag state. */
+
+.drop-zone.dragging {
+
+    border-color: #6d28d9;
+
+    background: #f5f0ff;
+
+    transform: scale(1.005);
+
+}
+
+
+/* Selected state. */
+
+.drop-zone.has-file {
+
+    border-color: #7c3aed;
+
+    background: #faf8ff;
+
+}
+
+
+/* =========================================================
+   FILE REQUIREMENTS
+   ========================================================= */
+
+.file-requirements {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 10px;
+
+    margin-top: 15px;
+
+}
+
+
+/* Requirement item. */
+
+.file-requirements > div {
+
+    min-height: 57px;
+
+    padding: 9px 10px;
+
+    border: 1px solid #eaecf0;
+
+    border-radius: 9px;
+
+    background: #ffffff;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 4px;
+
+}
+
+
+/* Requirement icon. */
+
+.requirement-icon {
+
+    color: #6d28d9;
+
+    font-size: 9px;
+
+    font-weight: 800;
+
+}
+
+
+/* Requirement description. */
+
+.file-requirements > div > span:last-child {
+
+    color: #667085;
+
+    font-size: 9px;
+
+    text-align: center;
+
+}
+
+
+/* =========================================================
+   UPLOAD BUTTON
+   ========================================================= */
+
+.upload-button {
+
+    width: 100%;
+
+    min-height: 48px;
+
+    margin-top: 16px;
+
+    padding: 0 18px;
+
+    border: 0;
+
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #6d28d9,
+            #8b5cf6
+        );
+
+    color: #ffffff;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    cursor: pointer;
+
+    font-size: 12px;
+
+    font-weight: 750;
+
+    box-shadow:
+        0 8px 20px
+        rgba(109, 40, 217, 0.20);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        opacity 0.2s ease;
+
+}
+
+
+/* Upload button hover. */
+
+.upload-button:hover {
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 11px 25px
+        rgba(109, 40, 217, 0.27);
+
+}
+
+
+/* Disabled upload button. */
+
+.upload-button:disabled {
+
+    cursor: wait;
+
+    opacity: 0.75;
+
+    transform: none;
+
+}
+
+
+/* =========================================================
+   PRIVACY NOTE
+   ========================================================= */
+
+.privacy-note {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 8px;
+
+    margin-top: 15px;
+
+    padding-top: 15px;
+
+    border-top: 1px solid #f0f2f5;
+
+}
+
+
+/* Privacy icon. */
+
+.privacy-note > span {
+
+    font-size: 11px;
+
+}
+
+
+/* Privacy text. */
+
+.privacy-note p {
+
+    margin: 0;
+
+    color: #98a2b3;
+
+    font-size: 9.5px;
+
+    line-height: 1.55;
+
+}
+
+
+/* =========================================================
+   INFORMATION CARD
+   ========================================================= */
+
+.info-card {
+
+    padding: 27px;
+
+    border-radius: 16px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #25134d,
+            #3d1f78
+        );
+
+    color: #ffffff;
+
+    box-shadow:
+        0 15px 35px
+        rgba(37, 19, 77, 0.18);
+
+}
+
+
+/* Information icon. */
+
+.info-icon {
+
+    width: 40px;
+
+    height: 40px;
+
+    margin-bottom: 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 11px;
+
+    background:
+        rgba(255, 255, 255, 0.12);
+
+    color: #d8b4fe;
+
+    font-size: 17px;
+
+}
+
+
+/* Info eyebrow. */
+
+.info-card .eyebrow {
+
+    color: #c4b5fd;
+
+}
+
+
+/* Info title. */
+
+.info-card h2 {
+
+    margin: 8px 0 9px;
+
+    color: #ffffff;
+
+    font-size: 22px;
+
+    line-height: 1.2;
+
+    letter-spacing: -0.3px;
+
+}
+
+
+/* Info description. */
+
+.info-card > p {
+
+    margin: 0;
+
+    color: #d9d2e9;
+
+    font-size: 11px;
+
+    line-height: 1.65;
+
+}
+
+
+/* =========================================================
+   PROCESS LIST
+   ========================================================= */
+
+.process-list {
+
+    margin-top: 25px;
+
+}
+
+
+/* Process item. */
+
+.process-item {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 12px;
+
+    padding: 15px 0;
+
+    border-top: 1px solid
+        rgba(255, 255, 255, 0.10);
+
+}
+
+
+/* Process number. */
+
+.process-item > span {
+
+    width: 27px;
+
+    height: 27px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 8px;
+
+    background:
+        rgba(255, 255, 255, 0.10);
+
+    color: #ddd6fe;
+
+    font-size: 9px;
+
+    font-weight: 800;
+
+}
+
+
+/* Process title. */
+
+.process-item strong {
+
+    display: block;
+
+    color: #ffffff;
+
+    font-size: 11px;
+
+}
+
+
+/* Process description. */
+
+.process-item p {
+
+    margin: 4px 0 0;
+
+    color: #c8c0dc;
+
+    font-size: 9.5px;
+
+    line-height: 1.55;
+
+}
+
+
+/* =========================================================
+   RECENT UPLOADS
+   ========================================================= */
+
+.recent-section {
+
+    margin-top: 28px;
+
+    padding: 24px;
+
+    background: #ffffff;
+
+    border: 1px solid #e4e7ec;
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 10px 28px
+        rgba(15, 23, 42, 0.04);
+
+}
+
+
+/* Recent section header. */
+
+.section-header {
+
+    margin-bottom: 16px;
+
+}
+
+
+/* Recent heading. */
+
+.section-header h2 {
+
+    margin: 5px 0 0;
+
+    color: #101828;
+
+    font-size: 18px;
+
+    font-weight: 750;
+
+}
+
+
+/* Recent files list. */
+
+.recent-list {
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+
+/* Recent file row. */
+
+.recent-item {
+
+    min-height: 67px;
+
+    padding: 11px 0;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    border-top: 1px solid #f0f2f5;
+
+}
+
+
+/* File type icon. */
+
+.recent-file-icon {
+
+    width: 40px;
+
+    height: 40px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 10px;
+
+    background: #f3efff;
+
+    color: #6d28d9;
+
+    font-size: 8px;
+
+    font-weight: 800;
+
+}
+
+
+/* File information. */
+
+.recent-file-info {
+
+    min-width: 0;
+
+    flex: 1;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 4px;
+
+}
+
+
+/* Filename. */
+
+.recent-file-info strong {
+
+    color: #344054;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+
+    white-space: nowrap;
+
+}
+
+
+/* File metadata. */
+
+.recent-file-info > span {
+
+    color: #98a2b3;
+
+    font-size: 9px;
+
+}
+
+
+/* Metadata separator. */
+
+.dot {
+
+    padding: 0 4px;
+
+}
+
+
+/* Upload status. */
+
+.recent-status span {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    min-height: 25px;
+
+    padding: 0 9px;
+
+    border-radius: 999px;
+
+    background: #ecfdf3;
+
+    color: #027a48;
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+}
+
+
+/* =========================================================
+   RESPONSIVE TABLET
+   ========================================================= */
+
+@media (max-width: 850px) {
+
+    .upload-header {
+
+        padding: 0 22px;
+
+    }
+
+
+    .upload-container {
+
+        width: min(
+            100% - 30px,
+            720px
+        );
+
+        padding-top: 30px;
+
+    }
+
+
+    .page-intro {
+
+        align-items: flex-start;
+
+        flex-direction: column;
+
+    }
+
+
+    .upload-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .info-card {
+
+        order: 2;
+
+    }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE MOBILE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+    .upload-header {
+
+        min-height: auto;
+
+        padding: 15px;
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+    }
+
+
+    .header-left {
+
+        justify-content: center;
+
+    }
+
+
+    .header-actions {
+
+        display: grid;
+
+        grid-template-columns: 1fr 1fr;
+
+    }
+
+
+    .header-link {
+
+        width: 100%;
+
+    }
+
+
+    .upload-container {
+
+        width: calc(100% - 20px);
+
+        padding: 25px 0 45px;
+
+    }
+
+
+    .page-intro h1 {
+
+        font-size: 27px;
+
+    }
+
+
+    .user-badge {
+
+        width: 100%;
+
+    }
+
+
+    .upload-card {
+
+        padding: 18px;
+
+    }
+
+
+    .drop-zone {
+
+        min-height: 220px;
+
+        padding: 25px 15px;
+
+    }
+
+
+    .file-requirements {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .file-requirements > div {
+
+        flex-direction: row;
+
+        justify-content: flex-start;
+
+        padding: 10px 13px;
+
+    }
+
+
+    .info-card {
+
+        padding: 22px;
+
+    }
+
+
+    .recent-section {
+
+        padding: 18px;
+
+    }
+
+
+    .recent-item {
+
+        align-items: flex-start;
+
+    }
+
+
+    .recent-status {
+
+        display: none;
+
+    }
+
+}
+
+
+/* =========================================================
+   ACCESSIBILITY
+   ========================================================= */
+
+.header-link:focus-visible,
+.upload-button:focus-visible,
+.drop-zone:focus-within {
+
+    outline: 3px solid
+        rgba(139, 92, 246, 0.25);
+
+    outline-offset: 3px;
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    * {
+
+        scroll-behavior: auto !important;
+
+        transition: none !important;
+
+    }
+
+}

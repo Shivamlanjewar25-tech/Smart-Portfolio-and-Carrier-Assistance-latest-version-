@@ -1,0 +1,125 @@
+/* Remove default browser spacing from the webpage. */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Set the basic style of the entire webpage. */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* Main container used on the home page and dashboard. */
+.container {
+    width: 90%;
+    max-width: 700px;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Heading style. */
+.container h1 {
+    margin-bottom: 15px;
+}
+
+
+/* Paragraph style. */
+.container p {
+    margin-bottom: 20px;
+}
+
+
+/* Registration and login form container. */
+.form-container {
+    width: 90%;
+    max-width: 450px;
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Form heading. */
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+
+/* Label style. */
+.form-container label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+
+/* Text, email and password input style. */
+.form-container input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+
+/* Button style. */
+button,
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+/* Make the button slightly darker when the mouse is over it. */
+button:hover,
+.btn:hover {
+    background: #1d4ed8;
+}
+
+
+/* Error message style. */
+.error {
+    background: #fee2e2;
+    color: #991b1b;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+}
+
+
+/* Success message style. */
+.success {
+    background: #dcfce7;
+    color: #166534;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+}
+
+
+/* Links inside forms. */
+.form-container a {
+    color: #2563eb;
+}

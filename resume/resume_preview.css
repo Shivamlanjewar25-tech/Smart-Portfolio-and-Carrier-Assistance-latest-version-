@@ -1,0 +1,1020 @@
+/* =========================================================
+   SMART PORTFOLIO
+   PROFESSIONAL RESUME PREVIEW
+   ========================================================= */
+
+
+/* =========================================================
+   GLOBAL RESET
+   ========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+
+/* =========================================================
+   BODY
+   ========================================================= */
+
+body {
+
+    /* Professional system font stack. */
+    font-family:
+        Inter,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        Helvetica,
+        Arial,
+        sans-serif;
+
+    /* Preview background. */
+    background: #eef1f6;
+
+    /* Main text color. */
+    color: #172033;
+
+    /* Improve font rendering. */
+    -webkit-font-smoothing: antialiased;
+
+    /* Prevent horizontal scrolling. */
+    overflow-x: hidden;
+
+}
+
+
+/* =========================================================
+   PAGE WRAPPER
+   ========================================================= */
+
+.resume-preview-page {
+
+    width: 100%;
+
+    min-height: 100vh;
+
+    padding: 32px 24px 60px;
+
+}
+
+
+/* =========================================================
+   ACTION BAR
+   ========================================================= */
+
+.preview-actions {
+
+    width: min(1120px, 100%);
+
+    margin: 0 auto 24px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 16px;
+
+}
+
+
+.preview-actions-left,
+.preview-actions-right {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+}
+
+
+/* =========================================================
+   BUTTONS
+   ========================================================= */
+
+.preview-button {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-height: 42px;
+
+    padding: 10px 17px;
+
+    border-radius: 9px;
+
+    font-size: 13px;
+
+    font-weight: 650;
+
+    line-height: 1;
+
+    text-decoration: none;
+
+    white-space: nowrap;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.18s ease,
+        box-shadow 0.18s ease,
+        background 0.18s ease,
+        border-color 0.18s ease;
+
+}
+
+
+.preview-button-secondary {
+
+    background: #ffffff;
+
+    color: #344054;
+
+    border: 1px solid #d8dee9;
+
+}
+
+
+.preview-button-secondary:hover {
+
+    background: #f8fafc;
+
+    border-color: #c7ceda;
+
+    transform: translateY(-1px);
+
+}
+
+
+.preview-button-primary {
+
+    background:
+        linear-gradient(
+            135deg,
+            #6d28d9 0%,
+            #7c3aed 50%,
+            #8b5cf6 100%
+        );
+
+    color: #ffffff;
+
+    border: 1px solid #6d28d9;
+
+    box-shadow:
+        0 8px 20px
+        rgba(109, 40, 217, 0.22);
+
+}
+
+
+.preview-button-primary:hover {
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 11px 25px
+        rgba(109, 40, 217, 0.28);
+
+}
+
+
+/* =========================================================
+   RESUME PAPER
+   ========================================================= */
+
+.resume-paper {
+
+    /*
+     * A4 width.
+     */
+    width: 210mm;
+
+    /*
+     * Minimum A4 height.
+     */
+    min-height: 297mm;
+
+    /*
+     * Center the resume.
+     */
+    margin: 0 auto;
+
+    /*
+     * White document background.
+     */
+    background: #ffffff;
+
+    /*
+     * Professional internal spacing.
+     */
+    padding:
+        18mm
+        18mm
+        16mm;
+
+    /*
+     * Very subtle border.
+     */
+    border: 1px solid #e2e6ed;
+
+    /*
+     * Paper shadow for screen preview.
+     */
+    box-shadow:
+        0 20px 55px
+        rgba(15, 23, 42, 0.12);
+
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.resume-header {
+
+    position: relative;
+
+    padding-bottom: 18px;
+
+    margin-bottom: 24px;
+
+    border-bottom: 2px solid #6d28d9;
+
+}
+
+
+.resume-title-small {
+
+    margin-bottom: 7px;
+
+    color: #6d28d9;
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+
+    text-transform: uppercase;
+
+}
+
+
+.resume-label {
+
+    margin-bottom: 8px;
+
+    color: #6d28d9;
+
+    font-size: 9px;
+
+    font-weight: 800;
+
+    letter-spacing: 2.2px;
+
+}
+
+
+.resume-header h1 {
+
+    margin: 0;
+
+    color: #101828;
+
+    font-size: 31px;
+
+    font-weight: 800;
+
+    line-height: 1.12;
+
+    letter-spacing: -0.7px;
+
+}
+
+
+.resume-header h2 {
+
+    margin: 7px 0 15px;
+
+    color: #667085;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    line-height: 1.4;
+
+}
+
+
+/* =========================================================
+   CONTACT INFORMATION
+   ========================================================= */
+
+.contact-information {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    align-items: center;
+
+    gap: 7px 15px;
+
+    color: #667085;
+
+    font-size: 9.5px;
+
+    line-height: 1.5;
+
+}
+
+
+.contact-item {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 5px;
+
+}
+
+
+.contact-icon {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-width: 15px;
+
+    color: #6d28d9;
+
+    font-size: 9px;
+
+    font-weight: 800;
+
+}
+
+
+.contact-link {
+
+    color: #475467;
+
+    text-decoration: none;
+
+}
+
+
+.contact-link:hover {
+
+    color: #6d28d9;
+
+}
+
+
+/* =========================================================
+   RESUME SECTIONS
+   ========================================================= */
+
+.resume-section {
+
+    margin-bottom: 22px;
+
+}
+
+
+/* =========================================================
+   SECTION TITLE
+   ========================================================= */
+
+.section-title {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    margin-bottom: 10px;
+
+}
+
+
+.section-line {
+
+    width: 4px;
+
+    height: 16px;
+
+    flex-shrink: 0;
+
+    background:
+        linear-gradient(
+            180deg,
+            #6d28d9,
+            #8b5cf6
+        );
+
+    border-radius: 3px;
+
+}
+
+
+.section-title h3 {
+
+    margin: 0;
+
+    color: #344054;
+
+    font-size: 10.5px;
+
+    font-weight: 800;
+
+    line-height: 1.2;
+
+    letter-spacing: 1.15px;
+
+}
+
+
+/* =========================================================
+   SUMMARY
+   ========================================================= */
+
+.summary-text {
+
+    margin: 0;
+
+    color: #344054;
+
+    font-size: 10.8px;
+
+    line-height: 1.7;
+
+}
+
+
+/* =========================================================
+   SKILLS
+   ========================================================= */
+
+.skills-list {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 6px;
+
+}
+
+
+.skill-badge {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    min-height: 25px;
+
+    padding: 5px 10px;
+
+    background: #f8f7ff;
+
+    color: #5b21b6;
+
+    border: 1px solid #ddd6fe;
+
+    border-radius: 6px;
+
+    font-size: 9.5px;
+
+    font-weight: 650;
+
+}
+
+
+/* =========================================================
+   RESUME ITEM
+   ========================================================= */
+
+.resume-item {
+
+    margin-top: 13px;
+
+    padding-bottom: 13px;
+
+    border-bottom: 1px solid #eaecf0;
+
+}
+
+
+.resume-item:first-of-type {
+
+    margin-top: 12px;
+
+}
+
+
+.resume-item:last-child {
+
+    padding-bottom: 0;
+
+    border-bottom: none;
+
+}
+
+
+/* =========================================================
+   ITEM TOP
+   ========================================================= */
+
+.resume-item-top {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    gap: 20px;
+
+}
+
+
+/* =========================================================
+   ITEM TITLE
+   ========================================================= */
+
+.resume-item-title {
+
+    margin: 0;
+
+    color: #101828;
+
+    font-size: 11.5px;
+
+    font-weight: 750;
+
+    line-height: 1.35;
+
+}
+
+
+/* =========================================================
+   ITEM SUBTITLE
+   ========================================================= */
+
+.resume-item-subtitle {
+
+    margin-top: 3px;
+
+    color: #6d28d9;
+
+    font-size: 10px;
+
+    font-weight: 650;
+
+    line-height: 1.4;
+
+}
+
+
+/* =========================================================
+   ITEM LOCATION
+   ========================================================= */
+
+.resume-item-location {
+
+    margin-top: 2px;
+
+    color: #667085;
+
+    font-size: 9px;
+
+    line-height: 1.4;
+
+}
+
+
+/* =========================================================
+   ITEM DATE
+   ========================================================= */
+
+.resume-item-date {
+
+    flex-shrink: 0;
+
+    color: #667085;
+
+    font-size: 9px;
+
+    font-weight: 650;
+
+    line-height: 1.4;
+
+    text-align: right;
+
+    white-space: nowrap;
+
+}
+
+
+/* =========================================================
+   ITEM DESCRIPTION
+   ========================================================= */
+
+.resume-item-description {
+
+    margin-top: 7px;
+
+    color: #475467;
+
+    font-size: 9.8px;
+
+    line-height: 1.65;
+
+}
+
+
+/* =========================================================
+   PROJECT TECHNOLOGIES
+   ========================================================= */
+
+.resume-technologies {
+
+    margin-top: 6px;
+
+    color: #667085;
+
+    font-size: 9.5px;
+
+    line-height: 1.5;
+
+}
+
+
+.resume-technologies strong {
+
+    color: #344054;
+
+    font-weight: 700;
+
+}
+
+
+/* =========================================================
+   PROJECT / CREDENTIAL LINKS
+   ========================================================= */
+
+.resume-item-link {
+
+    display: inline-block;
+
+    margin-top: 6px;
+
+    color: #6d28d9;
+
+    font-size: 9.5px;
+
+    font-weight: 700;
+
+    line-height: 1.4;
+
+    text-decoration: none;
+
+}
+
+
+.resume-item-link:hover {
+
+    text-decoration: underline;
+
+}
+
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.resume-footer {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin-top: 35px;
+
+    padding-top: 10px;
+
+    border-top: 1px solid #e5e7eb;
+
+    color: #98a2b3;
+
+    font-size: 8px;
+
+    line-height: 1.4;
+
+}
+
+
+/* =========================================================
+   RESPONSIVE TABLET
+   ========================================================= */
+
+@media (max-width: 1000px) {
+
+    .resume-preview-page {
+
+        padding: 22px 15px 45px;
+
+    }
+
+
+    .resume-paper {
+
+        width: 100%;
+
+        min-height: auto;
+
+        padding: 45px 40px;
+
+    }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE MOBILE
+   ========================================================= */
+
+@media (max-width: 650px) {
+
+    .resume-preview-page {
+
+        padding: 15px 10px 35px;
+
+    }
+
+
+    .preview-actions {
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+    }
+
+
+    .preview-actions-left,
+    .preview-actions-right {
+
+        width: 100%;
+
+    }
+
+
+    .preview-actions-left {
+
+        display: block;
+
+    }
+
+
+    .preview-actions-right {
+
+        display: grid;
+
+        grid-template-columns: 1fr 1fr;
+
+    }
+
+
+    .preview-button {
+
+        width: 100%;
+
+    }
+
+
+    .resume-paper {
+
+        padding: 30px 22px;
+
+    }
+
+
+    .resume-header h1 {
+
+        font-size: 27px;
+
+    }
+
+
+    .resume-header h2 {
+
+        font-size: 13px;
+
+    }
+
+
+    .contact-information {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 6px;
+
+    }
+
+
+    .resume-item-top {
+
+        flex-direction: column;
+
+        gap: 5px;
+
+    }
+
+
+    .resume-item-date {
+
+        text-align: left;
+
+        white-space: normal;
+
+    }
+
+
+    .resume-footer {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+}
+
+
+/* =========================================================
+   PRINT SETTINGS
+   ========================================================= */
+
+@media print {
+
+    /*
+     * Remove screen background.
+     */
+    html,
+    body {
+
+        background: #ffffff !important;
+
+    }
+
+
+    /*
+     * Remove screen spacing.
+     */
+    .resume-preview-page {
+
+        padding: 0 !important;
+
+        margin: 0 !important;
+
+    }
+
+
+    /*
+     * Hide preview buttons.
+     */
+    .preview-actions {
+
+        display: none !important;
+
+    }
+
+
+    /*
+     * Make the resume A4 sized.
+     */
+    .resume-paper {
+
+        width: 210mm !important;
+
+        min-height: 297mm !important;
+
+        margin: 0 !important;
+
+        padding:
+            18mm
+            18mm
+            16mm !important;
+
+        border: none !important;
+
+        box-shadow: none !important;
+
+    }
+
+
+    /*
+     * Keep links clean when printing.
+     */
+    .contact-link,
+    .resume-item-link {
+
+        color: inherit;
+
+        text-decoration: none;
+
+    }
+
+
+    /*
+     * Prevent sections from splitting unnecessarily.
+     */
+    .resume-section {
+
+        page-break-inside: avoid;
+
+        break-inside: avoid;
+
+    }
+
+
+    /*
+     * Keep individual resume entries together.
+     */
+    .resume-item {
+
+        page-break-inside: avoid;
+
+        break-inside: avoid;
+
+    }
+
+
+    /*
+     * Keep header together.
+     */
+    .resume-header {
+
+        page-break-inside: avoid;
+
+        break-inside: avoid;
+
+    }
+
+
+    /*
+     * Keep footer together.
+     */
+    .resume-footer {
+
+        page-break-inside: avoid;
+
+        break-inside: avoid;
+
+    }
+
+}
+
+
+/* =========================================================
+   A4 PAGE
+   ========================================================= */
+
+@page {
+
+    size: A4;
+
+    margin: 0;
+
+}

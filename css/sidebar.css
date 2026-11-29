@@ -1,0 +1,762 @@
+/* =========================================================
+   SMART PORTFOLIO & CAREER ASSISTANT
+   SIDEBAR CSS
+   ========================================================= */
+
+/* =========================================================
+   ROOT VARIABLES
+   ========================================================= */
+
+:root {
+    --spca-sidebar-width: 280px;
+    --spca-sidebar-collapsed-width: 76px;
+
+    --spca-purple-dark: #6d28d9;
+    --spca-purple: #7c3aed;
+    --spca-purple-light: #8b5cf6;
+
+    --spca-sidebar-bg: #11132f;
+    --spca-sidebar-text: #cbd0e0;
+    --spca-sidebar-muted: #8991a5;
+}
+
+
+/* =========================================================
+   SIDEBAR
+   ========================================================= */
+
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+
+    width: var(--spca-sidebar-width);
+    height: 100vh;
+
+    box-sizing: border-box;
+
+    background:
+        linear-gradient(
+            180deg,
+            #11132f 0%,
+            #121331 45%,
+            #15143a 100%
+        );
+
+    color: #ffffff;
+
+    z-index: 1000;
+
+    padding: 20px;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    transition:
+        width 0.25s ease,
+        padding 0.25s ease;
+}
+
+
+/* =========================================================
+   SIDEBAR SCROLLBAR
+   ========================================================= */
+
+.sidebar::-webkit-scrollbar {
+    width: 5px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+    background: rgba(139, 92, 246, 0.35);
+    border-radius: 10px;
+}
+
+
+/* =========================================================
+   BRAND
+   ========================================================= */
+
+.brand {
+    display: flex;
+    align-items: center;
+
+    gap: 13px;
+
+    margin-bottom: 38px;
+}
+
+.brand-logo {
+    width: 54px;
+    height: 54px;
+
+    flex-shrink: 0;
+
+    border-radius: 16px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #6d28d9,
+            #8b5cf6
+        );
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #ffffff;
+
+    font-size: 16px;
+    font-weight: 800;
+
+    box-shadow:
+        0 10px 25px
+        rgba(109, 40, 217, 0.25);
+}
+
+.brand-name {
+    font-size: 18px;
+    font-weight: 800;
+
+    white-space: nowrap;
+}
+
+.brand-name span {
+    display: block;
+
+    margin-top: 4px;
+
+    color: #a8aec2;
+
+    font-size: 10px;
+    font-weight: 500;
+}
+
+
+/* =========================================================
+   NAVIGATION TITLE
+   ========================================================= */
+
+.nav-title {
+    margin: 0 0 12px 15px;
+
+    color: #7f86a5;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1.5px;
+}
+
+
+/* =========================================================
+   NAVIGATION ITEM
+   ========================================================= */
+
+.nav-item {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+
+    gap: 13px;
+
+    padding: 14px 15px;
+
+    margin-bottom: 7px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: transparent;
+
+    color: #cbd0e0;
+
+    text-decoration: none;
+
+    appearance: none;
+    -webkit-appearance: none;
+
+    font-family: inherit;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    text-align: left;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+}
+
+
+/* =========================================================
+   NAVIGATION HOVER
+   ========================================================= */
+
+.nav-item:hover {
+    background: rgba(124, 58, 237, 0.13);
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   ACTIVE NAVIGATION
+   ========================================================= */
+
+.nav-item.active {
+    background:
+        linear-gradient(
+            135deg,
+            #392077,
+            #2b195f
+        );
+
+    color: #ffffff;
+
+    box-shadow:
+        0 8px 20px
+        rgba(0, 0, 0, 0.12);
+}
+
+
+/* =========================================================
+   NAVIGATION ICON
+   ========================================================= */
+
+.nav-icon {
+    width: 36px;
+    height: 36px;
+
+    flex-shrink: 0;
+
+    border-radius: 10px;
+
+    background: rgba(255, 255, 255, 0.06);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #c6a8ff;
+
+    font-size: 15px;
+}
+
+
+/* =========================================================
+   ACTIVE ICON
+   ========================================================= */
+
+.nav-item.active .nav-icon {
+    background: rgba(139, 92, 246, 0.25);
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   NAVIGATION TEXT
+   ========================================================= */
+
+.nav-text {
+    flex: 1;
+
+    line-height: 1.2;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   RESUME MENU
+   ========================================================= */
+
+.resume-menu {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   RESUME BUTTON
+   ========================================================= */
+
+.resume-toggle {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+
+    border: 0;
+
+    background: transparent;
+
+    color: inherit;
+
+    font-family: inherit;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    text-align: left;
+}
+
+
+/* =========================================================
+   RESUME ARROW
+   ========================================================= */
+
+.resume-arrow {
+    margin-left: auto;
+
+    color: #8f96b1;
+
+    font-size: 20px;
+
+    line-height: 1;
+
+    transition:
+        transform 0.2s ease;
+}
+
+
+/* Rotate arrow when submenu opens */
+
+.resume-menu.resume-open .resume-arrow {
+    transform: rotate(90deg);
+}
+
+
+/* =========================================================
+   RESUME SUBMENU
+   ========================================================= */
+
+.resume-submenu {
+    display: none;
+
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding-left: 49px;
+    padding-bottom: 5px;
+
+    overflow: hidden;
+}
+
+
+/* Show submenu */
+
+.resume-menu.resume-open .resume-submenu {
+    display: block;
+}
+
+
+/* =========================================================
+   SUBMENU ITEM
+   ========================================================= */
+
+.resume-submenu .submenu-item {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 9px 10px;
+
+    margin-bottom: 2px;
+
+    border-radius: 8px;
+
+    color: #aeb5ca;
+
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+}
+
+
+/* =========================================================
+   SUBMENU HOVER
+   ========================================================= */
+
+.resume-submenu .submenu-item:hover {
+    background: rgba(124, 58, 237, 0.12);
+
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   ACTIVE SUBMENU
+   ========================================================= */
+
+.resume-submenu .submenu-item.submenu-active {
+    background: rgba(124, 58, 237, 0.18);
+
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   SUBMENU ICON
+   ========================================================= */
+
+.resume-submenu .submenu-icon {
+    width: 20px;
+    min-width: 20px;
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #9b7bea;
+
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   SUBMENU TEXT
+   ========================================================= */
+
+.resume-submenu .submenu-text {
+    display: block;
+
+    flex: 1;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   ACCOUNT TITLE
+   ========================================================= */
+
+.account-title {
+    margin-top: 28px;
+}
+
+
+/* =========================================================
+   SIDEBAR BOTTOM
+   ========================================================= */
+
+.sidebar-bottom {
+    margin-top: 70px;
+}
+
+
+/* =========================================================
+   LOGOUT
+   ========================================================= */
+
+.logout-item {
+    color: #aeb5ca;
+}
+
+.logout-item:hover {
+    background: rgba(239, 68, 68, 0.10);
+
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   FOCUS
+   ========================================================= */
+
+.nav-item:focus-visible {
+    outline: 2px solid #8b5cf6;
+
+    outline-offset: 2px;
+}
+
+
+/* =========================================================
+   NEW SIDEBAR TOGGLE
+   ========================================================= */
+
+.spca-sidebar-toggle {
+    position: fixed;
+
+    top: 145px;
+
+    left: var(--spca-sidebar-width);
+
+    transform: translateX(-50%);
+
+    width: 38px;
+    height: 38px;
+
+    padding: 0;
+
+    border: 2px solid #ffffff;
+
+    border-radius: 50%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #6d28d9,
+            #8b5cf6
+        );
+
+    color: #ffffff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    z-index: 1100;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 5px 16px
+        rgba(76, 29, 149, 0.35);
+
+    transition:
+        left 0.25s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+/* =========================================================
+   TOGGLE ICON
+   ========================================================= */
+
+.spca-toggle-icon {
+    display: block;
+
+    font-size: 18px;
+
+    line-height: 1;
+
+    font-weight: 700;
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   TOGGLE HOVER
+   ========================================================= */
+
+.spca-sidebar-toggle:hover {
+    transform:
+        translateX(-50%)
+        scale(1.06);
+
+    box-shadow:
+        0 7px 20px
+        rgba(76, 29, 149, 0.45);
+}
+
+
+/* =========================================================
+   TOGGLE ACTIVE
+   ========================================================= */
+
+.spca-sidebar-toggle:active {
+    transform:
+        translateX(-50%)
+        scale(0.94);
+}
+
+
+/* =========================================================
+   TOGGLE FOCUS
+   ========================================================= */
+
+.spca-sidebar-toggle:focus-visible {
+    outline: 3px solid rgba(139, 92, 246, 0.35);
+
+    outline-offset: 3px;
+}
+
+
+/* =========================================================
+   COLLAPSED SIDEBAR
+   ========================================================= */
+
+body.spca-sidebar-collapsed .sidebar {
+    width: var(--spca-sidebar-collapsed-width) !important;
+
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+
+/* =========================================================
+   COLLAPSED TOGGLE POSITION
+   ========================================================= */
+
+body.spca-sidebar-collapsed .spca-sidebar-toggle {
+    left: var(--spca-sidebar-collapsed-width);
+}
+
+
+/* =========================================================
+   COLLAPSED BRAND
+   ========================================================= */
+
+body.spca-sidebar-collapsed .brand {
+    justify-content: center;
+
+    margin-bottom: 30px;
+}
+
+body.spca-sidebar-collapsed .brand-name {
+    display: none !important;
+}
+
+
+/* =========================================================
+   COLLAPSED NAV TITLE
+   ========================================================= */
+
+body.spca-sidebar-collapsed .nav-title {
+    display: none !important;
+}
+
+
+/* =========================================================
+   COLLAPSED NAV ITEMS
+   ========================================================= */
+
+body.spca-sidebar-collapsed .nav-item {
+    justify-content: center;
+
+    gap: 0;
+
+    padding-left: 8px;
+    padding-right: 8px;
+
+    font-size: 0;
+}
+
+
+/* =========================================================
+   COLLAPSED NAV ICON
+   ========================================================= */
+
+body.spca-sidebar-collapsed .nav-icon {
+    margin: 0;
+
+    font-size: 15px !important;
+}
+
+
+/* =========================================================
+   HIDE NAV TEXT
+   ========================================================= */
+
+body.spca-sidebar-collapsed .nav-text {
+    display: none !important;
+}
+
+
+/* =========================================================
+   HIDE RESUME ARROW
+   ========================================================= */
+
+body.spca-sidebar-collapsed .resume-arrow {
+    display: none !important;
+}
+
+
+/* =========================================================
+   HIDE RESUME SUBMENU
+   ========================================================= */
+
+body.spca-sidebar-collapsed .resume-submenu {
+    display: none !important;
+}
+
+
+/* =========================================================
+   COLLAPSED SIDEBAR BOTTOM
+   ========================================================= */
+
+body.spca-sidebar-collapsed .sidebar-bottom {
+    margin-top: 40px;
+}
+
+
+/* =========================================================
+   RESPONSIVE TABLET
+   ========================================================= */
+
+@media (min-width: 701px) and (max-width: 1000px) {
+
+    :root {
+        --spca-sidebar-width: 220px;
+    }
+
+    .sidebar {
+        width: var(--spca-sidebar-width);
+    }
+
+    .spca-sidebar-toggle {
+        left: var(--spca-sidebar-width);
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+    .sidebar {
+        width: 230px;
+
+        transform: translateX(-100%);
+
+        transition:
+            transform 0.25s ease;
+    }
+
+    .spca-sidebar-toggle {
+        display: none;
+    }
+
+    body.spca-sidebar-collapsed .sidebar {
+        width: 230px !important;
+
+        transform: translateX(-100%) !important;
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 430px) {
+
+    .sidebar {
+        width: 220px;
+    }
+}

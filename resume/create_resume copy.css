@@ -1,0 +1,657 @@
+/* =========================================================
+   SMART PORTFOLIO - PROFESSIONAL RESUME BUILDER
+   create_resume.php
+   ========================================================= */
+
+
+/* =========================================================
+   GLOBAL PAGE RESET
+   ========================================================= */
+
+/* Remove browser default spacing from every element. */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Make the page use a clean professional font. */
+body {
+    font-family:
+        Inter,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        Arial,
+        sans-serif;
+
+    background: #f5f6fa;
+
+    color: #172033;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   MAIN RESUME PAGE
+   ========================================================= */
+
+.resume-page {
+
+    /* Keep the content centered instead of full screen. */
+    width: 100%;
+
+    /* Maximum professional dashboard width. */
+    max-width: 1180px;
+
+    /* Center the page horizontally. */
+    margin: 0 auto;
+
+    /* Space around the content. */
+    padding: 45px 30px 70px;
+}
+
+
+/* =========================================================
+   PAGE HEADER
+   ========================================================= */
+
+.resume-page-header {
+
+    /* Put title and My Resumes button beside each other. */
+    display: flex;
+
+    /* Push button to the right. */
+    justify-content: space-between;
+
+    /* Align content vertically. */
+    align-items: flex-start;
+
+    /* Space below header. */
+    margin-bottom: 30px;
+}
+
+
+/* Small purple heading. */
+.eyebrow {
+
+    display: inline-block;
+
+    margin-bottom: 7px;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+    color: #6d28d9;
+}
+
+
+/* Main page title. */
+.resume-page-header h1 {
+
+    margin: 0;
+
+    font-size: 32px;
+
+    line-height: 1.15;
+
+    font-weight: 800;
+
+    color: #172033;
+}
+
+
+/* Page subtitle. */
+.resume-page-header p {
+
+    margin-top: 8px;
+
+    font-size: 14px;
+
+    color: #7b8498;
+}
+
+
+/* =========================================================
+   HEADER BUTTON
+   ========================================================= */
+
+.secondary-button {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 10px 16px;
+
+    border: 1px solid #ddd6fe;
+
+    border-radius: 9px;
+
+    background: #ffffff;
+
+    color: #6d28d9;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition: all 0.2s ease;
+}
+
+
+/* Header button hover effect. */
+.secondary-button:hover {
+
+    background: #f5f3ff;
+
+    border-color: #c4b5fd;
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   ERROR MESSAGE
+   ========================================================= */
+
+.error-message {
+
+    margin-bottom: 20px;
+
+    padding: 13px 16px;
+
+    border: 1px solid #fecaca;
+
+    border-radius: 10px;
+
+    background: #fef2f2;
+
+    color: #b91c1c;
+
+    font-size: 13px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   RESUME FORM
+   ========================================================= */
+
+.resume-form {
+
+    /* Stack all sections vertically. */
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+}
+
+
+/* =========================================================
+   RESUME SECTION CARD
+   ========================================================= */
+
+.resume-section {
+
+    /* White professional card. */
+    background: #ffffff;
+
+    /* Light border. */
+    border: 1px solid #e8eaf0;
+
+    /* Rounded corners. */
+    border-radius: 16px;
+
+    /* Internal spacing. */
+    padding: 28px;
+
+    /* Soft professional shadow. */
+    box-shadow:
+        0 8px 25px rgba(16, 24, 40, 0.04);
+}
+
+
+/* =========================================================
+   SECTION HEADING
+   ========================================================= */
+
+.section-heading {
+
+    /* Put number and title beside each other. */
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 14px;
+
+    /* Space below heading. */
+    margin-bottom: 25px;
+
+    /* Bottom separator. */
+    padding-bottom: 18px;
+
+    border-bottom: 1px solid #eef0f4;
+}
+
+
+/* Section number box. */
+.section-number {
+
+    /* Fixed size. */
+    width: 40px;
+
+    height: 40px;
+
+    /* Rounded square. */
+    border-radius: 11px;
+
+    /* Purple background. */
+    background: #f1ebff;
+
+    /* Purple number. */
+    color: #6d28d9;
+
+    /* Center number. */
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    /* Number typography. */
+    font-size: 11px;
+
+    font-weight: 800;
+
+    /* Prevent shrinking. */
+    flex-shrink: 0;
+}
+
+
+/* Section title. */
+.section-heading h2 {
+
+    margin: 0;
+
+    font-size: 18px;
+
+    font-weight: 750;
+
+    color: #172033;
+}
+
+
+/* Section description. */
+.section-heading p {
+
+    margin-top: 4px;
+
+    font-size: 12px;
+
+    color: #8a91a5;
+}
+
+
+/* =========================================================
+   FORM GRID
+   ========================================================= */
+
+.form-grid {
+
+    /* Two-column form. */
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 20px;
+}
+
+
+/* =========================================================
+   FORM GROUP
+   ========================================================= */
+
+.form-group {
+
+    display: flex;
+
+    flex-direction: column;
+
+    margin-bottom: 20px;
+}
+
+
+/* Remove unnecessary bottom spacing inside grid. */
+.form-grid .form-group {
+
+    margin-bottom: 0;
+}
+
+
+/* =========================================================
+   LABEL
+   ========================================================= */
+
+.form-group label {
+
+    margin-bottom: 8px;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    color: #344054;
+}
+
+
+/* =========================================================
+   INPUTS
+   ========================================================= */
+
+.form-group input,
+.form-group textarea {
+
+    width: 100%;
+
+    min-height: 46px;
+
+    padding: 12px 14px;
+
+    border: 1px solid #dfe3eb;
+
+    border-radius: 10px;
+
+    background: #ffffff;
+
+    color: #172033;
+
+    font-family: inherit;
+
+    font-size: 13px;
+
+    outline: none;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+
+/* Textarea should be taller. */
+.form-group textarea {
+
+    min-height: 130px;
+
+    resize: vertical;
+
+    line-height: 1.6;
+}
+
+
+/* Input placeholder. */
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+
+    color: #a1a8b7;
+}
+
+
+/* Input focus. */
+.form-group input:focus,
+.form-group textarea:focus {
+
+    border-color: #8b5cf6;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 0 0 3px rgba(139, 92, 246, 0.10);
+}
+
+
+/* Readonly input. */
+.form-group input[readonly] {
+
+    background: #f8f9fc;
+
+    color: #667085;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   HELPER TEXT
+   ========================================================= */
+
+.form-group small {
+
+    margin-top: 6px;
+
+    font-size: 10px;
+
+    color: #98a2b3;
+}
+
+
+/* =========================================================
+   BUTTON AREA
+   ========================================================= */
+
+.form-actions {
+
+    /* Keep buttons on one row. */
+    display: flex;
+
+    justify-content: flex-end;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-top: 5px;
+}
+
+
+/* =========================================================
+   CANCEL BUTTON
+   ========================================================= */
+
+.cancel-button {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-height: 44px;
+
+    padding: 0 18px;
+
+    border: 1px solid #dfe3eb;
+
+    border-radius: 9px;
+
+    background: #ffffff;
+
+    color: #475467;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition: all 0.2s ease;
+}
+
+
+/* Cancel hover. */
+.cancel-button:hover {
+
+    background: #f8f9fc;
+
+    border-color: #cbd0d9;
+}
+
+
+/* =========================================================
+   PRIMARY SAVE BUTTON
+   ========================================================= */
+
+.primary-button {
+
+    min-height: 44px;
+
+    padding: 0 20px;
+
+    border: none;
+
+    border-radius: 9px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #6d28d9,
+            #8b5cf6
+        );
+
+    color: #ffffff;
+
+    font-family: inherit;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 6px 14px rgba(109, 40, 217, 0.20);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+/* Save button hover. */
+.primary-button:hover {
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 8px 18px rgba(109, 40, 217, 0.28);
+}
+
+
+/* =========================================================
+   RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    /* Reduce page width spacing. */
+    .resume-page {
+
+        padding: 30px 20px 50px;
+    }
+
+
+    /* Change two columns to one column. */
+    .form-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Stack header. */
+    .resume-page-header {
+
+        flex-direction: column;
+
+        gap: 18px;
+    }
+
+
+    /* Make header button full natural width. */
+    .secondary-button {
+
+        align-self: flex-start;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+    .resume-page {
+
+        padding: 25px 14px 40px;
+    }
+
+
+    .resume-page-header h1 {
+
+        font-size: 26px;
+    }
+
+
+    .resume-section {
+
+        padding: 20px;
+    }
+
+
+    .section-heading {
+
+        gap: 10px;
+    }
+
+
+    .section-number {
+
+        width: 36px;
+
+        height: 36px;
+    }
+
+
+    .section-heading h2 {
+
+        font-size: 16px;
+    }
+
+
+    .form-actions {
+
+        flex-direction: column-reverse;
+
+        align-items: stretch;
+    }
+
+
+    .cancel-button,
+    .primary-button {
+
+        width: 100%;
+    }
+}

@@ -1,0 +1,1266 @@
+/* =========================================================
+   SMART PORTFOLIO & CAREER ASSISTANT
+   DASHBOARD CSS
+   ========================================================= */
+
+
+/* =========================================================
+   ROOT VARIABLES
+   ========================================================= */
+
+:root {
+
+    /* Default expanded sidebar width. */
+    --spca-sidebar-width: 280px;
+
+    /* Width of collapsed sidebar. */
+    --spca-collapsed-width: 76px;
+
+    /* Main purple colors. */
+    --spca-purple: #7c3aed;
+    --spca-purple-dark: #6d28d9;
+    --spca-purple-light: #8b5cf6;
+
+    /* General border color. */
+    --spca-border: #eaecf0;
+
+    /* Muted text color. */
+    --spca-muted: #98a2b3;
+
+}
+
+
+/* =========================================================
+   DASHBOARD LAYOUT
+   ========================================================= */
+
+.dashboard-layout {
+
+    /* Make dashboard occupy the available screen. */
+    width: 100%;
+
+    /* Prevent horizontal overflow. */
+    min-width: 0;
+
+}
+
+
+/* =========================================================
+   MAIN DASHBOARD CONTENT
+   ========================================================= */
+
+.main-content {
+
+    /* Keep content beside the expanded sidebar. */
+    margin-left: var(--spca-sidebar-width);
+
+    /* Calculate remaining screen width. */
+    width: calc(100% - var(--spca-sidebar-width));
+
+    /* Prevent content from becoming too wide. */
+    min-width: 0;
+
+    /* Include padding inside width calculation. */
+    box-sizing: border-box;
+
+    /* Dashboard spacing. */
+    padding: 30px;
+
+    /* Smooth sidebar transition. */
+    transition:
+        margin-left 0.25s ease,
+        width 0.25s ease;
+
+}
+
+
+/* =========================================================
+   COLLAPSED MAIN CONTENT
+   ========================================================= */
+
+body.spca-sidebar-collapsed .main-content {
+
+    /* Move content toward the collapsed sidebar. */
+    margin-left: var(--spca-collapsed-width);
+
+    /* Give remaining space to the main content. */
+    width: calc(100% - var(--spca-collapsed-width));
+
+}
+
+
+/* =========================================================
+   TOP BAR
+   ========================================================= */
+
+.topbar {
+
+    /* Put title and user area side-by-side. */
+    display: flex;
+
+    /* Push them to opposite sides. */
+    justify-content: space-between;
+
+    /* Vertically center everything. */
+    align-items: center;
+
+    /* Space below top bar. */
+    margin-bottom: 30px;
+
+}
+
+
+/* =========================================================
+   PAGE TITLE
+   ========================================================= */
+
+.page-title {
+
+    /* Small spacing below title. */
+    margin-bottom: 5px;
+
+    /* Muted title color. */
+    color: #8991a5;
+
+    /* Small title size. */
+    font-size: 15px;
+
+}
+
+
+/* =========================================================
+   PAGE HEADING
+   ========================================================= */
+
+.page-heading {
+
+    /* Remove default heading margin. */
+    margin: 0;
+
+    /* Large dashboard heading. */
+    font-size: 32px;
+
+    /* Strong heading weight. */
+    font-weight: 800;
+
+    /* Dark heading color. */
+    color: #101828;
+
+}
+
+
+/* =========================================================
+   USER AREA
+   ========================================================= */
+
+.user-area {
+
+    /* Put user details and avatar together. */
+    display: flex;
+
+    /* Center vertically. */
+    align-items: center;
+
+    /* Space between user details and avatar. */
+    gap: 11px;
+
+}
+
+
+/* =========================================================
+   USER INFORMATION
+   ========================================================= */
+
+.user-info {
+
+    /* Align user information to the right. */
+    text-align: right;
+
+}
+
+
+/* =========================================================
+   USER NAME
+   ========================================================= */
+
+.user-info strong {
+
+    /* Put name on its own line. */
+    display: block;
+
+    /* Name size. */
+    font-size: 12px;
+
+    /* Dark name color. */
+    color: #101828;
+
+}
+
+
+/* =========================================================
+   USER EMAIL
+   ========================================================= */
+
+.user-info span {
+
+    /* Put email below name. */
+    display: block;
+
+    /* Small spacing above email. */
+    margin-top: 2px;
+
+    /* Muted email color. */
+    color: #98a2b3;
+
+    /* Email size. */
+    font-size: 10px;
+
+}
+
+
+/* =========================================================
+   AVATAR
+   ========================================================= */
+
+.avatar {
+
+    /* Avatar width. */
+    width: 42px;
+
+    /* Avatar height. */
+    height: 42px;
+
+    /* Make avatar circular. */
+    border-radius: 50%;
+
+    /* Purple gradient. */
+    background:
+        linear-gradient(
+            135deg,
+            #6d28d9,
+            #8b5cf6
+        );
+
+    /* White initials. */
+    color: #ffffff;
+
+    /* Center horizontally. */
+    display: flex;
+
+    /* Center vertically. */
+    align-items: center;
+
+    /* Center horizontally. */
+    justify-content: center;
+
+    /* Initial size. */
+    font-size: 12px;
+
+    /* Initial weight. */
+    font-weight: 700;
+
+}
+
+
+/* =========================================================
+   WELCOME CARD
+   ========================================================= */
+
+.welcome-card {
+
+    /* Allow decorative element to stay inside card. */
+    position: relative;
+
+    /* Hide decorative overflow. */
+    overflow: hidden;
+
+    /* Card spacing. */
+    padding: 28px 30px;
+
+    /* Space below card. */
+    margin-bottom: 25px;
+
+    /* Rounded corners. */
+    border-radius: 18px;
+
+    /* White text. */
+    color: #ffffff;
+
+    /* Dark purple gradient. */
+    background:
+        linear-gradient(
+            110deg,
+            #171442,
+            #312078,
+            #4c2a9a
+        );
+
+}
+
+
+/* =========================================================
+   WELCOME DECORATION
+   ========================================================= */
+
+.welcome-card::after {
+
+    /* Create decorative circle. */
+    content: "";
+
+    /* Circle position. */
+    position: absolute;
+
+    /* Circle width. */
+    width: 230px;
+
+    /* Circle height. */
+    height: 230px;
+
+    /* Move circle outside right edge. */
+    right: -70px;
+
+    /* Move circle upward. */
+    top: -100px;
+
+    /* Make circle round. */
+    border-radius: 50%;
+
+    /* Transparent purple decoration. */
+    background:
+        rgba(
+            139,
+            92,
+            246,
+            0.16
+        );
+
+}
+
+
+/* =========================================================
+   WELCOME HEADING
+   ========================================================= */
+
+.welcome-card h2 {
+
+    /* Keep heading above decoration. */
+    position: relative;
+
+    /* Set stacking order. */
+    z-index: 1;
+
+    /* Heading spacing. */
+    margin: 0 0 7px;
+
+    /* Heading size. */
+    font-size: 28px;
+
+}
+
+
+/* =========================================================
+   WELCOME DESCRIPTION
+   ========================================================= */
+
+.welcome-card p {
+
+    /* Keep text above decoration. */
+    position: relative;
+
+    /* Set stacking order. */
+    z-index: 1;
+
+    /* Remove default margin. */
+    margin: 0;
+
+    /* Light purple text. */
+    color: #d5d0ed;
+
+    /* Text size. */
+    font-size: 14px;
+
+    /* Comfortable line height. */
+    line-height: 1.6;
+
+}
+
+
+/* =========================================================
+   STATISTICS GRID
+   ========================================================= */
+
+.stats-grid {
+
+    /* Use CSS grid. */
+    display: grid;
+
+    /* Four equal columns. */
+    grid-template-columns: repeat(4, 1fr);
+
+    /* Space between cards. */
+    gap: 15px;
+
+    /* Space below statistics. */
+    margin-bottom: 25px;
+
+}
+
+
+/* =========================================================
+   STAT CARD
+   ========================================================= */
+
+.stat-card {
+
+    /* Card padding. */
+    padding: 18px;
+
+    /* Card border. */
+    border: 1px solid var(--spca-border);
+
+    /* Rounded corners. */
+    border-radius: 13px;
+
+    /* White background. */
+    background: #ffffff;
+
+    /* Soft shadow. */
+    box-shadow:
+        0 5px 20px
+        rgba(
+            16,
+            24,
+            40,
+            0.035
+        );
+
+    /* Smooth hover animation. */
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+
+}
+
+
+/* =========================================================
+   STAT CARD HOVER
+   ========================================================= */
+
+.stat-card:hover {
+
+    /* Move card slightly upward. */
+    transform: translateY(-2px);
+
+    /* Stronger hover shadow. */
+    box-shadow:
+        0 10px 25px
+        rgba(
+            16,
+            24,
+            40,
+            0.07
+        );
+
+}
+
+
+/* =========================================================
+   STAT ICON
+   ========================================================= */
+
+.stat-icon {
+
+    /* Icon width. */
+    width: 36px;
+
+    /* Icon height. */
+    height: 36px;
+
+    /* Space below icon. */
+    margin-bottom: 12px;
+
+    /* Rounded icon background. */
+    border-radius: 9px;
+
+    /* Light purple background. */
+    background: #f3edff;
+
+    /* Purple icon. */
+    color: var(--spca-purple);
+
+    /* Center icon. */
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    /* Icon size. */
+    font-size: 15px;
+
+}
+
+
+/* =========================================================
+   STAT NUMBER
+   ========================================================= */
+
+.stat-number {
+
+    /* Small spacing below number. */
+    margin-bottom: 3px;
+
+    /* Large number. */
+    font-size: 27px;
+
+    /* Strong number weight. */
+    font-weight: 800;
+
+    /* Dark number. */
+    color: #101828;
+
+}
+
+
+/* =========================================================
+   STAT LABEL
+   ========================================================= */
+
+.stat-label {
+
+    /* Muted label color. */
+    color: var(--spca-muted);
+
+    /* Label size. */
+    font-size: 13px;
+
+}
+
+
+/* =========================================================
+   SECTION HEADER
+   ========================================================= */
+
+.section-header {
+
+    /* Use flexbox. */
+    display: flex;
+
+    /* Push children apart. */
+    justify-content: space-between;
+
+    /* Center vertically. */
+    align-items: center;
+
+    /* Space below heading. */
+    margin-bottom: 12px;
+
+}
+
+
+/* =========================================================
+   SECTION TITLE
+   ========================================================= */
+
+.section-title {
+
+    /* Remove default heading margin. */
+    margin: 0;
+
+    /* Section heading size. */
+    font-size: 20px;
+
+    /* Strong heading. */
+    font-weight: 800;
+
+    /* Dark heading color. */
+    color: #101828;
+
+}
+
+
+/* =========================================================
+   FEATURE GRID
+   ========================================================= */
+
+.feature-grid {
+
+    /* Use grid layout. */
+    display: grid;
+
+    /* Two columns. */
+    grid-template-columns: repeat(2, 1fr);
+
+    /* Card spacing. */
+    gap: 15px;
+
+    /* Space below feature section. */
+    margin-bottom: 25px;
+
+}
+
+
+/* =========================================================
+   FEATURE CARD
+   ========================================================= */
+
+.feature-card {
+
+    /* Card spacing. */
+    padding: 20px;
+
+    /* Border. */
+    border: 1px solid var(--spca-border);
+
+    /* Rounded corners. */
+    border-radius: 13px;
+
+    /* White background. */
+    background: #ffffff;
+
+    /* Smooth hover animation. */
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+
+}
+
+
+/* =========================================================
+   FEATURE CARD HOVER
+   ========================================================= */
+
+.feature-card:hover {
+
+    /* Move card upward. */
+    transform: translateY(-3px);
+
+    /* Purple border. */
+    border-color: #ddd1ff;
+
+    /* Soft shadow. */
+    box-shadow:
+        0 12px 30px
+        rgba(
+            16,
+            24,
+            40,
+            0.08
+        );
+
+}
+
+
+/* =========================================================
+   FEATURE ICON
+   ========================================================= */
+
+.feature-icon {
+
+    /* Icon width. */
+    width: 40px;
+
+    /* Icon height. */
+    height: 40px;
+
+    /* Space below icon. */
+    margin-bottom: 12px;
+
+    /* Rounded corners. */
+    border-radius: 10px;
+
+    /* Light purple background. */
+    background: #f3edff;
+
+    /* Purple icon. */
+    color: var(--spca-purple-dark);
+
+    /* Center icon. */
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    /* Icon size. */
+    font-size: 17px;
+
+}
+
+
+/* =========================================================
+   FEATURE HEADING
+   ========================================================= */
+
+.feature-card h3 {
+
+    /* Heading spacing. */
+    margin: 0 0 6px;
+
+    /* Heading color. */
+    color: #101828;
+
+    /* Heading size. */
+    font-size: 16px;
+
+}
+
+
+/* =========================================================
+   FEATURE DESCRIPTION
+   ========================================================= */
+
+.feature-card p {
+
+    /* Description spacing. */
+    margin: 0 0 14px;
+
+    /* Muted text. */
+    color: #8a93a6;
+
+    /* Description size. */
+    font-size: 13px;
+
+    /* Comfortable line height. */
+    line-height: 1.6;
+
+}
+
+
+/* =========================================================
+   FEATURE BUTTON
+   ========================================================= */
+
+.feature-button {
+
+    /* Keep text and arrow together. */
+    display: inline-flex;
+
+    /* Center vertically. */
+    align-items: center;
+
+    /* Space between text and arrow. */
+    gap: 5px;
+
+    /* Purple link. */
+    color: var(--spca-purple);
+
+    /* Link size. */
+    font-size: 13px;
+
+    /* Strong link. */
+    font-weight: 700;
+
+    /* Remove underline. */
+    text-decoration: none;
+
+    /* Show pointer cursor. */
+    cursor: pointer;
+
+}
+
+
+/* =========================================================
+   FEATURE BUTTON HOVER
+   ========================================================= */
+
+.feature-button:hover {
+
+    /* Darker purple on hover. */
+    color: var(--spca-purple-dark);
+
+}
+
+
+/* =========================================================
+   BOTTOM GRID
+   ========================================================= */
+
+.bottom-grid {
+
+    /* Use grid. */
+    display: grid;
+
+    /* Two equal columns. */
+    grid-template-columns: 1fr 1fr;
+
+    /* Space between cards. */
+    gap: 15px;
+
+}
+
+
+/* =========================================================
+   BOTTOM CARD
+   ========================================================= */
+
+.bottom-card {
+
+    /* Card spacing. */
+    padding: 20px;
+
+    /* Border. */
+    border: 1px solid var(--spca-border);
+
+    /* Rounded corners. */
+    border-radius: 13px;
+
+    /* White background. */
+    background: #ffffff;
+
+}
+
+
+/* =========================================================
+   PROGRESS TOP
+   ========================================================= */
+
+.progress-top {
+
+    /* Put label and percentage on same row. */
+    display: flex;
+
+    /* Push them apart. */
+    justify-content: space-between;
+
+    /* Center vertically. */
+    align-items: center;
+
+    /* Space below row. */
+    margin-bottom: 10px;
+
+    /* Small text. */
+    font-size: 11px;
+
+    /* Strong text. */
+    font-weight: 700;
+
+    /* Dark gray text. */
+    color: #344054;
+
+}
+
+
+/* =========================================================
+   PROGRESS PERCENT
+   ========================================================= */
+
+.progress-percent {
+
+    /* Purple percentage. */
+    color: var(--spca-purple);
+
+}
+
+
+/* =========================================================
+   PROGRESS BAR
+   ========================================================= */
+
+.progress-bar {
+
+    /* Full available width. */
+    width: 100%;
+
+    /* Small bar height. */
+    height: 7px;
+
+    /* Hide overflowing fill. */
+    overflow: hidden;
+
+    /* Space below progress bar. */
+    margin-bottom: 9px;
+
+    /* Rounded corners. */
+    border-radius: 10px;
+
+    /* Light background. */
+    background: #eeeef3;
+
+}
+
+
+/* =========================================================
+   PROGRESS FILL
+   ========================================================= */
+
+.progress-fill {
+
+    /* Fill entire bar height. */
+    height: 100%;
+
+    /* Rounded fill. */
+    border-radius: 10px;
+
+    /* Purple gradient. */
+    background:
+        linear-gradient(
+            90deg,
+            #6d28d9,
+            #8b5cf6
+        );
+
+    /* Smooth width changes. */
+    transition: width 0.4s ease;
+
+}
+
+
+/* =========================================================
+   PROGRESS DESCRIPTION
+   ========================================================= */
+
+.progress-description {
+
+    /* Muted text. */
+    color: #98a2b3;
+
+    /* Small text. */
+    font-size: 10px;
+
+    /* Comfortable line height. */
+    line-height: 1.5;
+
+}
+
+
+/* =========================================================
+   ACTIVITY
+   ========================================================= */
+
+.activity {
+
+    /* Put icon and text in one row. */
+    display: flex;
+
+    /* Center vertically. */
+    align-items: center;
+
+    /* Space between icon and text. */
+    gap: 10px;
+
+    /* Activity spacing. */
+    padding: 9px 0;
+
+    /* Bottom separator. */
+    border-bottom:
+        1px solid #f0f1f4;
+
+}
+
+
+/* =========================================================
+   LAST ACTIVITY
+   ========================================================= */
+
+.activity:last-child {
+
+    /* Remove bottom border from last item. */
+    border-bottom: none;
+
+}
+
+
+/* =========================================================
+   ACTIVITY ICON
+   ========================================================= */
+
+.activity-icon {
+
+    /* Icon width. */
+    width: 30px;
+
+    /* Icon height. */
+    height: 30px;
+
+    /* Prevent shrinking. */
+    flex-shrink: 0;
+
+    /* Rounded corners. */
+    border-radius: 8px;
+
+    /* Light purple background. */
+    background: #f3edff;
+
+    /* Purple icon. */
+    color: var(--spca-purple);
+
+    /* Center icon. */
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    /* Icon size. */
+    font-size: 12px;
+
+}
+
+
+/* =========================================================
+   ACTIVITY TEXT
+   ========================================================= */
+
+.activity-text {
+
+    /* Gray text. */
+    color: #667085;
+
+    /* Small text. */
+    font-size: 10px;
+
+}
+
+
+/* =========================================================
+   SIDEBAR COLLAPSE SUPPORT
+   ========================================================= */
+
+/*
+ * When the body has the class
+ * "spca-sidebar-collapsed", the sidebar itself
+ * should become narrow.
+ *
+ * This works if sidebar.php uses the class
+ * "sidebar" or "spca-sidebar".
+ */
+
+body.spca-sidebar-collapsed .sidebar,
+body.spca-sidebar-collapsed .spca-sidebar {
+
+    /* Reduce sidebar width. */
+    width: var(--spca-collapsed-width);
+
+}
+
+
+/*
+ * Hide sidebar text when collapsed.
+ */
+
+body.spca-sidebar-collapsed .sidebar .sidebar-text,
+body.spca-sidebar-collapsed .sidebar .nav-text,
+body.spca-sidebar-collapsed .spca-sidebar .sidebar-text,
+body.spca-sidebar-collapsed .spca-sidebar .nav-text {
+
+    /* Hide navigation text. */
+    display: none;
+
+}
+
+
+/*
+ * Center sidebar navigation when collapsed.
+ */
+
+body.spca-sidebar-collapsed .sidebar .nav-item,
+body.spca-sidebar-collapsed .spca-sidebar .nav-item {
+
+    /* Center contents. */
+    justify-content: center;
+
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (min-width: 701px) and (max-width: 1000px) {
+
+    :root {
+
+        /* Smaller sidebar on tablets. */
+        --spca-sidebar-width: 220px;
+
+    }
+
+
+    .main-content {
+
+        /* Keep content beside sidebar. */
+        margin-left: var(--spca-sidebar-width);
+
+        /* Calculate remaining width. */
+        width:
+            calc(
+                100% -
+                var(--spca-sidebar-width)
+            );
+
+        /* Tablet padding. */
+        padding: 25px;
+
+    }
+
+
+    body.spca-sidebar-collapsed .main-content {
+
+        /* Use collapsed width. */
+        margin-left: var(--spca-collapsed-width);
+
+        /* Calculate remaining width. */
+        width:
+            calc(
+                100% -
+                var(--spca-collapsed-width)
+            );
+
+    }
+
+
+    .stats-grid {
+
+        /* Two columns on tablet. */
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+    .main-content {
+
+        /* Full width on mobile. */
+        width: 100%;
+
+        /* Remove sidebar spacing. */
+        margin-left: 0;
+
+        /* Mobile padding. */
+        padding: 20px;
+
+    }
+
+
+    body.spca-sidebar-collapsed .main-content {
+
+        /* Full width even when sidebar is collapsed. */
+        width: 100%;
+
+        /* No left margin on mobile. */
+        margin-left: 0;
+
+    }
+
+
+    .topbar {
+
+        /* Smaller topbar spacing. */
+        margin-bottom: 20px;
+
+    }
+
+
+    .page-heading {
+
+        /* Smaller heading. */
+        font-size: 26px;
+
+    }
+
+
+    .welcome-card {
+
+        /* Smaller welcome card padding. */
+        padding: 23px;
+
+    }
+
+
+    .welcome-card h2 {
+
+        /* Smaller welcome heading. */
+        font-size: 23px;
+
+    }
+
+
+    .welcome-card p {
+
+        /* Smaller welcome description. */
+        font-size: 13px;
+
+    }
+
+
+    .stats-grid {
+
+        /* Two statistics columns. */
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+
+    .feature-grid {
+
+        /* One feature card per row. */
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .bottom-grid {
+
+        /* One bottom card per row. */
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .user-info {
+
+        /* Hide email/name area on mobile. */
+        display: none;
+
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 430px) {
+
+    .main-content {
+
+        /* Smaller mobile padding. */
+        padding: 15px;
+
+    }
+
+
+    .stats-grid {
+
+        /* One statistic per row. */
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .page-heading {
+
+        /* Smaller heading. */
+        font-size: 23px;
+
+    }
+
+
+    .welcome-card h2 {
+
+        /* Smaller welcome heading. */
+        font-size: 21px;
+
+    }
+
+}

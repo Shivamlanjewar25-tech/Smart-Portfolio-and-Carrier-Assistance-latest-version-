@@ -1,0 +1,90 @@
+/* =========================================================
+   FOOTER CSS
+   ========================================================= */
+
+
+/* Main footer. */
+.site-footer {
+
+    margin-left: 245px;
+
+    width: calc(100% - 245px);
+
+    min-height: 55px;
+
+    padding: 18px 34px;
+
+    border-top: 1px solid #e8eaf0;
+
+    background: #ffffff;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    color: #98a2b3;
+
+    font-size: 9px;
+
+}
+
+
+/* Footer left side. */
+.footer-left {
+
+    font-weight: 500;
+
+}
+
+
+/* Footer right side. */
+.footer-right {
+
+    text-align: right;
+
+}
+
+
+/* Medium screen footer. */
+@media (max-width: 1000px) {
+
+    .site-footer {
+
+        margin-left: 205px;
+
+        width: calc(100% - 205px);
+
+    }
+
+}
+
+
+/* Mobile footer. */
+@media (max-width: 700px) {
+
+    .site-footer {
+
+        margin-left: 0;
+
+        width: 100%;
+
+        padding: 16px 20px;
+
+        flex-direction: column;
+
+        gap: 6px;
+
+        text-align: center;
+
+    }
+
+
+    .footer-right {
+
+        text-align: center;
+
+    }
+
+}
